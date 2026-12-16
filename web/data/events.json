@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T00:08:53.665008-04:00",
+  "generated_at": "2026-12-16T15:18:47.195170-04:00",
   "events": [
     {
       "id": "e-79c61f6e7c",
@@ -1700,30 +1700,6 @@
       "description": "A special event hosted by Parks Department. Takes place Saturday, Dec 19, 9:00 AM\u201310:00 AM at Rockaway Beach Boardwalk: Beach 108th Street."
     },
     {
-      "id": "e-646f4909d4",
-      "title": "Hiking Club Series: Intermediate Fitness Hike John Muir",
-      "category": "outabout",
-      "subcategory": "street-fairs",
-      "tags": [
-        "free",
-        "outdoor"
-      ],
-      "neighborhood": "midtownE",
-      "borough": "manhattan",
-      "venue": "Van Cortlandt Park: John Muir Nature Trail",
-      "start": "2026-12-19T10:00:00.000-04:00",
-      "end": "2026-12-19T12:00:00.000-04:00",
-      "price": "free",
-      "tentpole": false,
-      "sources": [
-        {
-          "name": "NYC Open Data",
-          "url": "https://data.cityofnewyork.us/d/tvpp-9vvx"
-        }
-      ],
-      "description": "A special event hosted by Parks Department. Takes place Saturday, Dec 19, 10:00 AM\u201312:00 PM at Van Cortlandt Park: John Muir Nature Trail."
-    },
-    {
       "id": "e-84412e3b91",
       "title": "Parade of the Divine Child Jesus",
       "category": "outabout",
@@ -1747,6 +1723,30 @@
         }
       ],
       "description": "A religious event hosted by Police Department. Takes place Saturday, Dec 19, 10:00 AM\u201310:50 AM at 185 SUYDAM STREET,185 SUYDAM STREET,185 SUYDAM STREET,185 SUYDAM STREET,185 SUYDAM STREET,185 SUYDAM STREET."
+    },
+    {
+      "id": "e-646f4909d4",
+      "title": "Hiking Club Series: Intermediate Fitness Hike John Muir",
+      "category": "outabout",
+      "subcategory": "street-fairs",
+      "tags": [
+        "free",
+        "outdoor"
+      ],
+      "neighborhood": "midtownE",
+      "borough": "manhattan",
+      "venue": "Van Cortlandt Park: John Muir Nature Trail",
+      "start": "2026-12-19T10:00:00.000-04:00",
+      "end": "2026-12-19T12:00:00.000-04:00",
+      "price": "free",
+      "tentpole": false,
+      "sources": [
+        {
+          "name": "NYC Open Data",
+          "url": "https://data.cityofnewyork.us/d/tvpp-9vvx"
+        }
+      ],
+      "description": "A special event hosted by Parks Department. Takes place Saturday, Dec 19, 10:00 AM\u201312:00 PM at Van Cortlandt Park: John Muir Nature Trail."
     },
     {
       "id": "e-03908ce8cb",
@@ -5451,509 +5451,6 @@
       "description": "A special event hosted by Parks Department. Takes place Saturday, Jun 5, 10:00 AM\u201312:00 PM at Baisley Pond Park: Large Lawn Area Zone 04."
     },
     {
-      "id": "e-6fdca3bcb9",
-      "title": "Steve Ash Trio",
-      "category": "stagesound",
-      "subcategory": "concerts",
-      "tags": [
-        "g-jazz"
-      ],
-      "neighborhood": "midtownE",
-      "borough": "manhattan",
-      "venue": "Mezzrow",
-      "start": "2026-12-15T23:00:00Z",
-      "end": "2026-12-16T02:00:00+00:00",
-      "price": "$$",
-      "tentpole": false,
-      "sources": [
-        {
-          "name": "Ticketmaster",
-          "url": "https://www.ticketweb.com/event/steve-ash-trio-mezzrow-tickets/14388234"
-        }
-      ],
-      "description": "Live show at Mezzrow on Tuesday, Dec 15 at 7:00 PM. Tickets via Ticketmaster, from $44\u2013$44."
-    },
-    {
-      "id": "e-77164b2fbf",
-      "title": "Jon Gordon Quartet",
-      "category": "stagesound",
-      "subcategory": "concerts",
-      "tags": [
-        "g-jazz"
-      ],
-      "neighborhood": "midtownE",
-      "borough": "manhattan",
-      "venue": "Smalls Jazz Club",
-      "start": "2026-12-15T23:00:00Z",
-      "end": "2026-12-16T02:00:00+00:00",
-      "price": "$$",
-      "tentpole": false,
-      "sources": [
-        {
-          "name": "Ticketmaster",
-          "url": "https://www.ticketweb.com/event/jon-gordon-quartet-smalls-jazz-club-tickets/14389574"
-        }
-      ],
-      "description": "Live show at Smalls Jazz Club on Tuesday, Dec 15 at 7:00 PM. Tickets via Ticketmaster, from $44\u2013$44."
-    },
-    {
-      "id": "e-73d3297e0e",
-      "title": "Haley Heynderickx",
-      "category": "stagesound",
-      "subcategory": "concerts",
-      "tags": [
-        "g-indie"
-      ],
-      "neighborhood": "les",
-      "borough": "manhattan",
-      "venue": "Bowery Ballroom",
-      "start": "2026-12-16T00:00:00Z",
-      "end": "2026-12-16T03:00:00+00:00",
-      "price": "$$",
-      "tentpole": false,
-      "sources": [
-        {
-          "name": "Ticketmaster",
-          "url": "https://www.ticketmaster.com/haley-heynderickx-new-york-new-york-12-15-2026/event/0000652FB78FEB75"
-        }
-      ],
-      "description": "Live show at Bowery Ballroom on Tuesday, Dec 15 at 8:00 PM. Tickets via Ticketmaster."
-    },
-    {
-      "id": "e-1e1e84f900",
-      "title": "Russell Howard",
-      "category": "stagesound",
-      "subcategory": "comedy-clubs",
-      "tags": [
-        "comedy"
-      ],
-      "neighborhood": "gramercy",
-      "borough": "manhattan",
-      "venue": "Gramercy Theatre",
-      "start": "2026-12-16T00:00:00Z",
-      "end": "2026-12-16T03:00:00+00:00",
-      "price": "$$",
-      "tentpole": false,
-      "sources": [
-        {
-          "name": "Ticketmaster",
-          "url": "https://www.ticketmaster.com/russell-howard-new-york-new-york-12-15-2026/event/000065199B06E5B2"
-        }
-      ],
-      "description": "Live show at Gramercy Theatre on Tuesday, Dec 15 at 8:00 PM. Tickets via Ticketmaster."
-    },
-    {
-      "id": "e-899734f9df",
-      "title": "Heidi Clark",
-      "category": "stagesound",
-      "subcategory": "concerts",
-      "tags": [
-        "g-jazz"
-      ],
-      "neighborhood": "midtownE",
-      "borough": "manhattan",
-      "venue": "Wild Horses",
-      "start": "2026-12-16T00:00:00Z",
-      "end": "2026-12-16T03:00:00+00:00",
-      "price": "$",
-      "tentpole": false,
-      "sources": [
-        {
-          "name": "Ticketmaster",
-          "url": "https://www.ticketweb.com/event/heidi-clark-wild-horses-tickets/15110483"
-        }
-      ],
-      "description": "Live show at Wild Horses on Tuesday, Dec 15 at 8:00 PM. Tickets via Ticketmaster, from $0\u2013$0."
-    },
-    {
-      "id": "e-1087168ce1",
-      "title": "Stacey Kent",
-      "category": "stagesound",
-      "subcategory": "concerts",
-      "tags": [
-        "g-jazz"
-      ],
-      "neighborhood": "midtownE",
-      "borough": "manhattan",
-      "venue": "Birdland Jazz Club",
-      "start": "2026-12-16T00:00:00Z",
-      "end": "2026-12-16T03:00:00+00:00",
-      "price": "$",
-      "tentpole": false,
-      "sources": [
-        {
-          "name": "Ticketmaster",
-          "url": "https://www.ticketweb.com/event/stacey-kent-birdland-jazz-club-tickets/15005713"
-        },
-        {
-          "name": "Ticketmaster",
-          "url": "https://www.ticketweb.com/event/stacey-kent-birdland-jazz-club-tickets/15005793"
-        }
-      ],
-      "description": "Live show at Birdland Jazz Club on Tuesday, Dec 15 at 10:30 PM. Tickets via Ticketmaster, from $0\u2013$0."
-    },
-    {
-      "id": "e-fbf8a90c17",
-      "title": "CowTools | Nonsense | CreB Yummy | Cookie",
-      "category": "stagesound",
-      "subcategory": "concerts",
-      "tags": [
-        "music"
-      ],
-      "neighborhood": "midtownE",
-      "borough": "manhattan",
-      "venue": "Berlin",
-      "start": "2026-12-16T00:00:00Z",
-      "end": "2026-12-16T03:00:00+00:00",
-      "price": "$",
-      "tentpole": false,
-      "sources": [
-        {
-          "name": "Ticketmaster",
-          "url": "https://www.ticketweb.com/event/cowtools-nonsense-creb-berlin-tickets/15054843"
-        }
-      ],
-      "description": "Live show at Berlin on Tuesday, Dec 15 at 8:00 PM. Tickets via Ticketmaster, from $13\u2013$13."
-    },
-    {
-      "id": "e-aa278b69a3",
-      "title": "Chris Botti",
-      "category": "stagesound",
-      "subcategory": "concerts",
-      "tags": [
-        "g-jazz"
-      ],
-      "neighborhood": "westvillage",
-      "borough": "manhattan",
-      "venue": "Blue Note Jazz Club",
-      "start": "2026-12-16T00:00:00Z",
-      "end": "2026-12-16T03:00:00+00:00",
-      "price": "$$$",
-      "tentpole": false,
-      "sources": [
-        {
-          "name": "Ticketmaster",
-          "url": "https://www.ticketweb.com/event/chris-botti-blue-note-jazz-club-tickets/14237934"
-        },
-        {
-          "name": "Ticketmaster",
-          "url": "https://www.ticketweb.com/event/chris-botti-blue-note-jazz-club-tickets/14238034"
-        }
-      ],
-      "description": "Live show at Blue Note Jazz Club on Tuesday, Dec 15 at 10:30 PM. Tickets via Ticketmaster, from $89\u2013$272."
-    },
-    {
-      "id": "e-0e79a17722",
-      "title": "An Evening of Stand Up with Trevor Noah",
-      "category": "stagesound",
-      "subcategory": "comedy-clubs",
-      "tags": [
-        "comedy"
-      ],
-      "neighborhood": "uws",
-      "borough": "manhattan",
-      "venue": "Beacon Theatre",
-      "start": "2026-12-16T00:30:00Z",
-      "end": "2026-12-16T03:30:00+00:00",
-      "price": "$$",
-      "tentpole": false,
-      "sources": [
-        {
-          "name": "Ticketmaster",
-          "url": "https://www.ticketmaster.com/an-evening-of-stand-up-with-new-york-new-york-12-15-2026/event/3B00654AFAA17375"
-        }
-      ],
-      "description": "Live show at Beacon Theatre on Tuesday, Dec 15 at 8:30 PM. Tickets via Ticketmaster."
-    },
-    {
-      "id": "e-ffdaa757fe",
-      "title": "Steve Ash Trio",
-      "category": "stagesound",
-      "subcategory": "concerts",
-      "tags": [
-        "g-jazz"
-      ],
-      "neighborhood": "midtownE",
-      "borough": "manhattan",
-      "venue": "Mezzrow",
-      "start": "2026-12-16T00:30:00Z",
-      "end": "2026-12-16T03:30:00+00:00",
-      "price": "$$",
-      "tentpole": false,
-      "sources": [
-        {
-          "name": "Ticketmaster",
-          "url": "https://www.ticketweb.com/event/steve-ash-trio-mezzrow-tickets/14387944"
-        }
-      ],
-      "description": "Live show at Mezzrow on Tuesday, Dec 15 at 8:30 PM. Tickets via Ticketmaster, from $44\u2013$44."
-    },
-    {
-      "id": "e-1621d2d781",
-      "title": "Jon Gordon Quartet",
-      "category": "stagesound",
-      "subcategory": "concerts",
-      "tags": [
-        "g-jazz"
-      ],
-      "neighborhood": "midtownE",
-      "borough": "manhattan",
-      "venue": "Smalls Jazz Club",
-      "start": "2026-12-16T00:30:00Z",
-      "end": "2026-12-16T03:30:00+00:00",
-      "price": "$$",
-      "tentpole": false,
-      "sources": [
-        {
-          "name": "Ticketmaster",
-          "url": "https://www.ticketweb.com/event/jon-gordon-quartet-smalls-jazz-club-tickets/14389044"
-        }
-      ],
-      "description": "Live show at Smalls Jazz Club on Tuesday, Dec 15 at 8:30 PM. Tickets via Ticketmaster, from $44\u2013$44."
-    },
-    {
-      "id": "e-0e2e00294a",
-      "title": "Ehud Asherie Trio",
-      "category": "stagesound",
-      "subcategory": "concerts",
-      "tags": [
-        "g-jazz"
-      ],
-      "neighborhood": "midtownE",
-      "borough": "manhattan",
-      "venue": "Jazzcultural",
-      "start": "2026-12-16T00:30:00Z",
-      "end": "2026-12-16T03:30:00+00:00",
-      "price": "$$",
-      "tentpole": false,
-      "sources": [
-        {
-          "name": "Ticketmaster",
-          "url": "https://www.ticketweb.com/event/ehud-asherie-trio-jazzcultural-tickets/14382034"
-        },
-        {
-          "name": "Ticketmaster",
-          "url": "https://www.ticketweb.com/event/ehud-asherie-trio-jazzcultural-tickets/14382234"
-        }
-      ],
-      "description": "Live show at Jazzcultural on Tuesday, Dec 15 at 10:00 PM. Tickets via Ticketmaster, from $44\u2013$44."
-    },
-    {
-      "id": "e-6bc9c19d6c",
-      "title": "Bria | Tella | Outl13r",
-      "category": "stagesound",
-      "subcategory": "concerts",
-      "tags": [
-        "music"
-      ],
-      "neighborhood": "midtownE",
-      "borough": "manhattan",
-      "venue": "Bowery Palace",
-      "start": "2026-12-16T01:00:00Z",
-      "end": "2026-12-16T04:00:00+00:00",
-      "price": "$",
-      "tentpole": false,
-      "sources": [
-        {
-          "name": "Ticketmaster",
-          "url": "https://www.ticketweb.com/event/bria-tella-outl13r-bowery-palace-tickets/15092263"
-        }
-      ],
-      "description": "Live show at Bowery Palace on Tuesday, Dec 15 at 9:00 PM. Tickets via Ticketmaster, from $16\u2013$16."
-    },
-    {
-      "id": "e-376ed2c258",
-      "title": "Live Weekly Bluegrass with  Allison Kelly",
-      "category": "stagesound",
-      "subcategory": "concerts",
-      "tags": [
-        "music"
-      ],
-      "neighborhood": "midtownE",
-      "borough": "manhattan",
-      "venue": "Lucinda's",
-      "start": "2026-12-16T01:00:00Z",
-      "end": "2026-12-16T04:00:00+00:00",
-      "price": "$",
-      "tentpole": false,
-      "sources": [
-        {
-          "name": "Ticketmaster",
-          "url": "https://www.ticketweb.com/event/live-weekly-bluegrass-with-lucindas-tickets/13950814"
-        }
-      ],
-      "description": "Live show at Lucinda's on Tuesday, Dec 15 at 9:00 PM. Tickets via Ticketmaster, from $0\u2013$0."
-    },
-    {
-      "id": "e-fdf922def2",
-      "title": "Formidable! Aznavour: The Story Of A Legend",
-      "category": "stagesound",
-      "subcategory": "concerts",
-      "tags": [
-        "music"
-      ],
-      "neighborhood": "midtownW",
-      "borough": "manhattan",
-      "venue": "Town Hall",
-      "start": "2026-12-16T01:00:00Z",
-      "end": "2026-12-16T04:00:00+00:00",
-      "price": "$$",
-      "tentpole": false,
-      "sources": [
-        {
-          "name": "Ticketmaster",
-          "url": "https://www.ticketmaster.com/formidable-aznavour-the-story-of-a-new-york-new-york-12-15-2026/event/030064C1B39C1596"
-        }
-      ],
-      "description": "Live show at Town Hall on Tuesday, Dec 15 at 9:00 PM. Tickets via Ticketmaster."
-    },
-    {
-      "id": "e-9e5946639e",
-      "title": "Vince Giordano and the Nighthawks",
-      "category": "stagesound",
-      "subcategory": "concerts",
-      "tags": [
-        "g-jazz"
-      ],
-      "neighborhood": "midtownE",
-      "borough": "manhattan",
-      "venue": "Birdland Theater",
-      "start": "2026-12-16T01:30:00Z",
-      "end": "2026-12-16T04:30:00+00:00",
-      "price": "$",
-      "tentpole": false,
-      "sources": [
-        {
-          "name": "Ticketmaster",
-          "url": "https://www.ticketweb.com/event/vince-giordano-and-the-nighthawks-birdland-theater-tickets/15006493"
-        }
-      ],
-      "description": "Live show at Birdland Theater on Tuesday, Dec 15 at 9:30 PM. Tickets via Ticketmaster, from $0\u2013$0."
-    },
-    {
-      "id": "e-356f2fb117",
-      "title": "Jerry Z Band with Oz Noy, Lenny White, Mike Clark and Chad LB - Break Allegro Record Release Party",
-      "category": "stagesound",
-      "subcategory": "concerts",
-      "tags": [
-        "g-jazz"
-      ],
-      "neighborhood": "midtownE",
-      "borough": "manhattan",
-      "venue": "Iridium",
-      "start": "2026-12-16T01:30:00Z",
-      "end": "2026-12-16T04:30:00+00:00",
-      "price": "$$",
-      "tentpole": false,
-      "sources": [
-        {
-          "name": "Ticketmaster",
-          "url": "https://www.ticketweb.com/event/jerry-z-band-with-oz-iridium-tickets/14380934"
-        }
-      ],
-      "description": "Live show at Iridium on Tuesday, Dec 15 at 9:30 PM. Tickets via Ticketmaster, from $39\u2013$44."
-    },
-    {
-      "id": "e-231bf405c0",
-      "title": "Jack Armbrust, Alaina May, Molly Frances",
-      "category": "stagesound",
-      "subcategory": "concerts",
-      "tags": [
-        "music"
-      ],
-      "neighborhood": "les",
-      "borough": "manhattan",
-      "venue": "Mercury Lounge",
-      "start": "2026-12-16T02:00:00Z",
-      "end": "2026-12-16T05:00:00+00:00",
-      "price": "$$",
-      "tentpole": false,
-      "sources": [
-        {
-          "name": "Ticketmaster",
-          "url": "https://www.ticketmaster.com/jack-armbrust-alaina-may-molly-frances-new-york-new-york-12-15-2026/event/0000656AA191CCC7"
-        }
-      ],
-      "description": "Live show at Mercury Lounge on Tuesday, Dec 15 at 10:00 PM. Tickets via Ticketmaster."
-    },
-    {
-      "id": "e-aa1d416060",
-      "title": "Toru Dodo Trio",
-      "category": "stagesound",
-      "subcategory": "concerts",
-      "tags": [
-        "g-jazz"
-      ],
-      "neighborhood": "midtownE",
-      "borough": "manhattan",
-      "venue": "Mezzrow",
-      "start": "2026-12-16T02:00:00Z",
-      "end": "2026-12-16T05:00:00+00:00",
-      "price": "$$",
-      "tentpole": false,
-      "sources": [
-        {
-          "name": "Ticketmaster",
-          "url": "https://www.ticketweb.com/event/toru-dodo-trio-mezzrow-tickets/14387614"
-        },
-        {
-          "name": "Ticketmaster",
-          "url": "https://www.ticketweb.com/event/toru-dodo-trio-mezzrow-tickets/14387984"
-        }
-      ],
-      "description": "Live show at Mezzrow on Tuesday, Dec 15 at 10:00 PM. Tickets via Ticketmaster, from $44\u2013$44."
-    },
-    {
-      "id": "e-c57c06e950",
-      "title": "Ricky Rodriguez Quartet",
-      "category": "stagesound",
-      "subcategory": "concerts",
-      "tags": [
-        "g-jazz"
-      ],
-      "neighborhood": "midtownE",
-      "borough": "manhattan",
-      "venue": "Smalls Jazz Club",
-      "start": "2026-12-16T02:00:00Z",
-      "end": "2026-12-16T05:00:00+00:00",
-      "price": "$$",
-      "tentpole": false,
-      "sources": [
-        {
-          "name": "Ticketmaster",
-          "url": "https://www.ticketweb.com/event/ricky-rodriguez-quartet-smalls-jazz-club-tickets/14388894"
-        },
-        {
-          "name": "Ticketmaster",
-          "url": "https://www.ticketweb.com/event/ricky-rodriguez-quartet-smalls-jazz-club-tickets/14388954"
-        }
-      ],
-      "description": "Live show at Smalls Jazz Club on Tuesday, Dec 15 at 10:00 PM. Tickets via Ticketmaster, from $44\u2013$44."
-    },
-    {
-      "id": "e-e129edc575",
-      "title": "A Christmas Carol",
-      "category": "stagesound",
-      "subcategory": "concerts",
-      "tags": [
-        "music"
-      ],
-      "neighborhood": "midtownE",
-      "borough": "manhattan",
-      "venue": "Perelman Performing Arts Center",
-      "start": "2026-12-16T18:00:00Z",
-      "end": "2026-12-16T21:00:00+00:00",
-      "price": "$$",
-      "tentpole": false,
-      "sources": [
-        {
-          "name": "Ticketmaster",
-          "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAZyoO"
-        }
-      ],
-      "description": "Live show at Perelman Performing Arts Center on Wednesday, Dec 16 at 2:00 PM. Tickets via Ticketmaster."
-    },
-    {
       "id": "e-764cc77f76",
       "title": "David Ostwald's Louis Armstrong Eternity Band",
       "category": "stagesound",
@@ -9517,9 +9014,13 @@
         {
           "name": "Ticketmaster",
           "url": "https://www.ticketweb.com/event/chris-botti-blue-note-jazz-club-tickets/14238014"
+        },
+        {
+          "name": "Ticketmaster",
+          "url": "https://www.ticketweb.com/event/chris-botti-blue-note-jazz-club-tickets/14237964"
         }
       ],
-      "description": "Live show at Blue Note Jazz Club on Monday, Dec 21 at 8:00 PM. Tickets via Ticketmaster, from $89\u2013$272."
+      "description": "Live show at Blue Note Jazz Club on Monday, Dec 21 at 10:30 PM. Tickets via Ticketmaster, from $89\u2013$272."
     },
     {
       "id": "e-0465d9a6bb",
@@ -9659,9 +9160,13 @@
         {
           "name": "Ticketmaster",
           "url": "https://www.ticketweb.com/event/a-swinging-birdland-christmas-birdland-jazz-club-tickets/15005853"
+        },
+        {
+          "name": "Ticketmaster",
+          "url": "https://www.ticketweb.com/event/a-swinging-birdland-christmas-birdland-jazz-club-tickets/15005883"
         }
       ],
-      "description": "Live show at Birdland Jazz Club on Monday, Dec 21 at 9:30 PM. Tickets via Ticketmaster, from $46\u2013$82."
+      "description": "Live show at Birdland Jazz Club on Monday, Dec 21 at 11:30 PM. Tickets via Ticketmaster, from $46\u2013$82."
     },
     {
       "id": "e-f3eb3f72aa",
@@ -9705,6 +9210,10 @@
         {
           "name": "Ticketmaster",
           "url": "https://www.ticketweb.com/event/jesse-green-trio-mezzrow-tickets/14387894"
+        },
+        {
+          "name": "Ticketmaster",
+          "url": "https://www.ticketweb.com/event/jesse-green-trio-mezzrow-tickets/14387854"
         }
       ],
       "description": "Live show at Mezzrow on Monday, Dec 21 at 10:00 PM. Tickets via Ticketmaster, from $44\u2013$44."
@@ -9728,6 +9237,10 @@
         {
           "name": "Ticketmaster",
           "url": "https://www.ticketweb.com/event/mike-ledonne-quartet-smalls-jazz-club-tickets/14389174"
+        },
+        {
+          "name": "Ticketmaster",
+          "url": "https://www.ticketweb.com/event/mike-ledonne-quartet-smalls-jazz-club-tickets/14389774"
         }
       ],
       "description": "Live show at Smalls Jazz Club on Monday, Dec 21 at 10:00 PM. Tickets via Ticketmaster, from $44\u2013$44."
@@ -9754,6 +9267,121 @@
         }
       ],
       "description": "Live show at Birdland on Monday, Dec 21 at 10:30 PM. Tickets via Ticketmaster."
+    },
+    {
+      "id": "e-2564c0e7d0",
+      "title": "The World Famous Harlem Gospel Choir",
+      "category": "stagesound",
+      "subcategory": "concerts",
+      "tags": [
+        "music"
+      ],
+      "neighborhood": "westvillage",
+      "borough": "manhattan",
+      "venue": "Blue Note Jazz Club",
+      "start": "2026-12-22T18:30:00Z",
+      "end": "2026-12-22T21:30:00+00:00",
+      "price": "$$",
+      "tentpole": false,
+      "sources": [
+        {
+          "name": "Ticketmaster",
+          "url": "https://www.ticketweb.com/event/the-world-famous-harlem-gospel-blue-note-jazz-club-tickets/15030273"
+        }
+      ],
+      "description": "Live show at Blue Note Jazz Club on Tuesday, Dec 22 at 2:30 PM. Tickets via Ticketmaster, from $38\u2013$44."
+    },
+    {
+      "id": "e-a0a290fced",
+      "title": "Christmas with Champian Fulton",
+      "category": "stagesound",
+      "subcategory": "concerts",
+      "tags": [
+        "g-jazz"
+      ],
+      "neighborhood": "midtownE",
+      "borough": "manhattan",
+      "venue": "Birdland Jazz Club",
+      "start": "2026-12-22T22:30:00Z",
+      "end": "2026-12-23T01:30:00+00:00",
+      "price": "$$",
+      "tentpole": false,
+      "sources": [
+        {
+          "name": "Ticketmaster",
+          "url": "https://www.ticketweb.com/event/christmas-with-champian-fulton-birdland-jazz-club-tickets/15005953"
+        }
+      ],
+      "description": "Live show at Birdland Jazz Club on Tuesday, Dec 22 at 6:30 PM. Tickets via Ticketmaster, from $46\u2013$56."
+    },
+    {
+      "id": "e-abf646d7ef",
+      "title": "DINHO DINHO",
+      "category": "stagesound",
+      "subcategory": "concerts",
+      "tags": [
+        "g-indie"
+      ],
+      "neighborhood": "les",
+      "borough": "manhattan",
+      "venue": "Mercury Lounge",
+      "start": "2026-12-22T23:00:00Z",
+      "end": "2026-12-23T02:00:00+00:00",
+      "price": "$$",
+      "tentpole": false,
+      "sources": [
+        {
+          "name": "Ticketmaster",
+          "url": "https://www.ticketmaster.com/dinho-dinho-new-york-new-york-12-22-2026/event/00006582F82C5BF8"
+        }
+      ],
+      "description": "Live show at Mercury Lounge on Tuesday, Dec 22 at 7:00 PM. Tickets via Ticketmaster."
+    },
+    {
+      "id": "e-22ac409eba",
+      "title": "Harvey Diamond w. Cameron Brown",
+      "category": "stagesound",
+      "subcategory": "concerts",
+      "tags": [
+        "g-jazz"
+      ],
+      "neighborhood": "midtownE",
+      "borough": "manhattan",
+      "venue": "Mezzrow",
+      "start": "2026-12-22T23:00:00Z",
+      "end": "2026-12-23T02:00:00+00:00",
+      "price": "$$",
+      "tentpole": false,
+      "sources": [
+        {
+          "name": "Ticketmaster",
+          "url": "https://www.ticketweb.com/event/harvey-diamond-w-cameron-brown-mezzrow-tickets/14388494"
+        }
+      ],
+      "description": "Live show at Mezzrow on Tuesday, Dec 22 at 7:00 PM. Tickets via Ticketmaster, from $44\u2013$44."
+    },
+    {
+      "id": "e-60cb79123b",
+      "title": "Amanda Monaco Quartet",
+      "category": "stagesound",
+      "subcategory": "concerts",
+      "tags": [
+        "g-jazz"
+      ],
+      "neighborhood": "midtownE",
+      "borough": "manhattan",
+      "venue": "Smalls Jazz Club",
+      "start": "2026-12-22T23:00:00Z",
+      "end": "2026-12-23T02:00:00+00:00",
+      "price": "$$",
+      "tentpole": false,
+      "sources": [
+        {
+          "name": "Ticketmaster",
+          "url": "https://www.ticketweb.com/event/amanda-monaco-quartet-smalls-jazz-club-tickets/14389334"
+        }
+      ],
+      "description": "Live show at Smalls Jazz Club on Tuesday, Dec 22 at 7:00 PM. Tickets via Ticketmaster, from $44\u2013$44."
     }
   ]
 }
