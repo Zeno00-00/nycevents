@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T02:12:34.967323-04:00",
+  "generated_at": "2026-12-16T00:08:53.665008-04:00",
   "events": [
     {
       "id": "e-79c61f6e7c",
@@ -670,151 +670,6 @@
         }
       ],
       "description": "Rotating selection of American art from the Whitney's permanent collection. Free admission on Friday nights."
-    },
-    {
-      "id": "e-cdb414990b",
-      "title": "Green Market",
-      "category": "outabout",
-      "subcategory": "street-fairs",
-      "tags": [
-        "free",
-        "outdoor"
-      ],
-      "neighborhood": "fidi",
-      "borough": "manhattan",
-      "venue": "Bowling Green: Subway Plaza (Cobblestone)",
-      "start": "2026-12-15T00:00:00.000-04:00",
-      "end": "2026-12-15T23:55:00.000-04:00",
-      "price": "free",
-      "tentpole": false,
-      "sources": [
-        {
-          "name": "NYC Open Data",
-          "url": "https://data.cityofnewyork.us/d/tvpp-9vvx"
-        }
-      ],
-      "description": "A special event hosted by Parks Department. Takes place Tuesday, Dec 15, 12:00 AM\u201311:55 PM at Bowling Green: Subway Plaza (Cobblestone)."
-    },
-    {
-      "id": "e-02717f312a",
-      "title": "Union Square Holiday Market 2026",
-      "category": "outabout",
-      "subcategory": "street-fairs",
-      "tags": [
-        "free",
-        "outdoor"
-      ],
-      "neighborhood": "gramercy",
-      "borough": "manhattan",
-      "venue": "Union Square Park: South Plaza",
-      "start": "2026-12-15T00:00:00.000-04:00",
-      "end": "2026-12-15T23:55:00.000-04:00",
-      "price": "free",
-      "tentpole": false,
-      "sources": [
-        {
-          "name": "NYC Open Data",
-          "url": "https://data.cityofnewyork.us/d/tvpp-9vvx"
-        }
-      ],
-      "description": "A special event hosted by Parks Department. Takes place Tuesday, Dec 15, 12:00 AM\u201311:55 PM at Union Square Park: South Plaza."
-    },
-    {
-      "id": "e-ad847aac2a",
-      "title": "NYE x America 250 Activation",
-      "category": "outabout",
-      "subcategory": "street-fairs",
-      "tags": [
-        "free",
-        "outdoor"
-      ],
-      "neighborhood": "midtownW",
-      "borough": "manhattan",
-      "venue": "Times Square: 42/43 Broadway Pedestrian Plaza (Times Sq) BROADWAY between WEST   42 STREET and WEST   43 STREET",
-      "start": "2026-12-15T00:01:00.000-04:00",
-      "end": "2026-12-15T19:00:00.000-04:00",
-      "price": "free",
-      "tentpole": false,
-      "sources": [
-        {
-          "name": "NYC Open Data",
-          "url": "https://data.cityofnewyork.us/d/tvpp-9vvx"
-        }
-      ],
-      "description": "A plaza partner event hosted by Street Activity Permit Office. Takes place Tuesday, Dec 15, 12:01 AM\u20137:00 PM at Times Square: 42/43 Broadway Pedestrian Plaza (Times Sq) BROADWAY between WEST   42 STREET and WEST   43 STREET."
-    },
-    {
-      "id": "e-b8eb490b6f",
-      "title": "Ft Washington Greenmarket Tuesday",
-      "category": "outabout",
-      "subcategory": "street-fairs",
-      "tags": [
-        "free",
-        "outdoor",
-        "food"
-      ],
-      "neighborhood": "eastvillage",
-      "borough": "manhattan",
-      "venue": "FT WASHINGTON AVENUE between WEST  168 STREET and WEST  169 STREET",
-      "start": "2026-12-15T08:00:00.000-04:00",
-      "end": "2026-12-15T18:00:00.000-04:00",
-      "price": "free",
-      "tentpole": false,
-      "sources": [
-        {
-          "name": "NYC Open Data",
-          "url": "https://data.cityofnewyork.us/d/tvpp-9vvx"
-        }
-      ],
-      "description": "A farmers market hosted by Street Activity Permit Office. Takes place Tuesday, Dec 15, 8:00 AM\u20136:00 PM at FT WASHINGTON AVENUE between WEST  168 STREET and WEST  169 STREET."
-    },
-    {
-      "id": "e-e7e6f12822",
-      "title": "SAIL Structure at Lou Gehrig Plaza",
-      "category": "outabout",
-      "subcategory": "street-fairs",
-      "tags": [
-        "free",
-        "outdoor"
-      ],
-      "neighborhood": "midtownE",
-      "borough": "manhattan",
-      "venue": "Lou Gehrig Plaza: Lou Gehrig Plaza E. 161st Street between Walton Ave and Grand Concourse",
-      "start": "2026-12-15T09:00:00.000-04:00",
-      "end": "2026-12-15T16:00:00.000-04:00",
-      "price": "free",
-      "tentpole": false,
-      "sources": [
-        {
-          "name": "NYC Open Data",
-          "url": "https://data.cityofnewyork.us/d/tvpp-9vvx"
-        }
-      ],
-      "description": "A plaza partner event hosted by Street Activity Permit Office. Takes place Tuesday, Dec 15, 9:00 AM\u20134:00 PM at Lou Gehrig Plaza: Lou Gehrig Plaza E. 161st Street between Walton Ave and Grand Concourse."
-    },
-    {
-      "id": "e-572a559f34",
-      "title": "ONYX Foot Stunt",
-      "category": "outabout",
-      "subcategory": "street-fairs",
-      "tags": [
-        "free",
-        "outdoor"
-      ],
-      "neighborhood": "chelsea",
-      "borough": "manhattan",
-      "venue": "Chelsea Triangle: 14/15 9 Avenue 9th Ave between 14th Street and 15th Street,  9TH AVE between 14TH ST and 15TH ST",
-      "start": "2026-12-15T11:00:00.000-04:00",
-      "end": "2026-12-15T17:00:00.000-04:00",
-      "price": "free",
-      "tentpole": false,
-      "sources": [
-        {
-          "name": "NYC Open Data",
-          "url": "https://data.cityofnewyork.us/d/tvpp-9vvx"
-        }
-      ],
-      "description": "A plaza event hosted by Street Activity Permit Office. Takes place Tuesday, Dec 15, 11:00 AM\u20135:00 PM at Chelsea Triangle: 14/15 9 Avenue 9th Ave between 14th Street and 15th Street,  9TH AVE between 14TH ST and 15TH ST."
     },
     {
       "id": "e-ca3d38531c",
@@ -3718,6 +3573,30 @@
       "description": "A plaza partner event hosted by Street Activity Permit Office. Takes place Monday, Dec 28, 9:00 AM\u20134:00 PM at Lou Gehrig Plaza: Lou Gehrig Plaza E. 161st Street between Walton Ave and Grand Concourse."
     },
     {
+      "id": "e-767a71efa8",
+      "title": "Good Riddance Day",
+      "category": "outabout",
+      "subcategory": "street-fairs",
+      "tags": [
+        "free",
+        "outdoor"
+      ],
+      "neighborhood": "midtownW",
+      "borough": "manhattan",
+      "venue": "Times Square: 42/43 Broadway Pedestrian Plaza (Times Sq) BROADWAY between WEST   42 STREET and WEST   43 STREET",
+      "start": "2026-12-28T12:00:00.000-04:00",
+      "end": "2026-12-28T13:00:00.000-04:00",
+      "price": "free",
+      "tentpole": false,
+      "sources": [
+        {
+          "name": "NYC Open Data",
+          "url": "https://data.cityofnewyork.us/d/tvpp-9vvx"
+        }
+      ],
+      "description": "A plaza partner event hosted by Street Activity Permit Office. Takes place Monday, Dec 28, 12:00 PM\u20131:00 PM at Times Square: 42/43 Broadway Pedestrian Plaza (Times Sq) BROADWAY between WEST   42 STREET and WEST   43 STREET."
+    },
+    {
       "id": "e-2f3b975f62",
       "title": "Union Square Holiday Market 2026",
       "category": "outabout",
@@ -3812,6 +3691,30 @@
         }
       ],
       "description": "A plaza partner event hosted by Street Activity Permit Office. Takes place Tuesday, Dec 29, 9:00 AM\u20134:00 PM at Lou Gehrig Plaza: Lou Gehrig Plaza E. 161st Street between Walton Ave and Grand Concourse."
+    },
+    {
+      "id": "e-2caf790136",
+      "title": "New Years Eve 2026 confetti test",
+      "category": "outabout",
+      "subcategory": "street-fairs",
+      "tags": [
+        "free",
+        "outdoor"
+      ],
+      "neighborhood": "midtownW",
+      "borough": "manhattan",
+      "venue": "Times Square: 45/46 Broadway Pedestrian Plaza (Times Sq) BROADWAY between WEST   45 STREET and WEST   46 STREET",
+      "start": "2026-12-29T11:00:00.000-04:00",
+      "end": "2026-12-29T13:00:00.000-04:00",
+      "price": "free",
+      "tentpole": false,
+      "sources": [
+        {
+          "name": "NYC Open Data",
+          "url": "https://data.cityofnewyork.us/d/tvpp-9vvx"
+        }
+      ],
+      "description": "A plaza partner event hosted by Street Activity Permit Office. Takes place Tuesday, Dec 29, 11:00 AM\u20131:00 PM at Times Square: 45/46 Broadway Pedestrian Plaza (Times Sq) BROADWAY between WEST   45 STREET and WEST   46 STREET."
     },
     {
       "id": "e-e3b9552048",
@@ -5194,6 +5097,76 @@
       "description": "A plaza partner event hosted by Street Activity Permit Office. Takes place Wednesday, Jan 13, 9:00 AM\u20134:00 PM at Lou Gehrig Plaza: Lou Gehrig Plaza E. 161st Street between Walton Ave and Grand Concourse."
     },
     {
+      "id": "e-4e01502b8a",
+      "title": "NYRR Open Run at Shore Road Park",
+      "category": "outabout",
+      "subcategory": "festival",
+      "tags": [
+        "outdoor"
+      ],
+      "neighborhood": "williamsburg",
+      "borough": "outer",
+      "venue": "Shore Road Park: 79th St Lawn",
+      "start": "2027-01-14T08:00:00.000-04:00",
+      "end": "2027-01-14T11:00:00.000-04:00",
+      "price": "free",
+      "tentpole": false,
+      "sources": [
+        {
+          "name": "NYC Open Data",
+          "url": "https://data.cityofnewyork.us/d/tvpp-9vvx"
+        }
+      ],
+      "description": "A special event hosted by Parks Department. Takes place Thursday, Jan 14, 8:00 AM\u201311:00 AM at Shore Road Park: 79th St Lawn."
+    },
+    {
+      "id": "e-50dff6fca3",
+      "title": "SAIL Structure at Lou Gehrig Plaza",
+      "category": "outabout",
+      "subcategory": "street-fairs",
+      "tags": [
+        "free",
+        "outdoor"
+      ],
+      "neighborhood": "midtownE",
+      "borough": "manhattan",
+      "venue": "Lou Gehrig Plaza: Lou Gehrig Plaza E. 161st Street between Walton Ave and Grand Concourse",
+      "start": "2027-01-14T09:00:00.000-04:00",
+      "end": "2027-01-14T16:00:00.000-04:00",
+      "price": "free",
+      "tentpole": false,
+      "sources": [
+        {
+          "name": "NYC Open Data",
+          "url": "https://data.cityofnewyork.us/d/tvpp-9vvx"
+        }
+      ],
+      "description": "A plaza partner event hosted by Street Activity Permit Office. Takes place Thursday, Jan 14, 9:00 AM\u20134:00 PM at Lou Gehrig Plaza: Lou Gehrig Plaza E. 161st Street between Walton Ave and Grand Concourse."
+    },
+    {
+      "id": "e-4ca05cc9c0",
+      "title": "NYRR Open Run at Flushing Meadows Corona Park",
+      "category": "outabout",
+      "subcategory": "festival",
+      "tags": [
+        "outdoor"
+      ],
+      "neighborhood": "flushing",
+      "borough": "outer",
+      "venue": "Flushing Meadows Corona Park: Zoo Large Event Area",
+      "start": "2027-01-14T18:00:00.000-04:00",
+      "end": "2027-01-14T21:00:00.000-04:00",
+      "price": "free",
+      "tentpole": false,
+      "sources": [
+        {
+          "name": "NYC Open Data",
+          "url": "https://data.cityofnewyork.us/d/tvpp-9vvx"
+        }
+      ],
+      "description": "A special event hosted by Parks Department. Takes place Thursday, Jan 14, 6:00 PM\u20139:00 PM at Flushing Meadows Corona Park: Zoo Large Event Area."
+    },
+    {
       "id": "e-98bd6436ab",
       "title": "Chase Away the Winter Blues Walk",
       "category": "outabout",
@@ -5478,248 +5451,6 @@
       "description": "A special event hosted by Parks Department. Takes place Saturday, Jun 5, 10:00 AM\u201312:00 PM at Baisley Pond Park: Large Lawn Area Zone 04."
     },
     {
-      "id": "e-4a8175e319",
-      "title": "Vince Giordano and the Nighthawks",
-      "category": "stagesound",
-      "subcategory": "concerts",
-      "tags": [
-        "g-jazz"
-      ],
-      "neighborhood": "midtownE",
-      "borough": "manhattan",
-      "venue": "Birdland Theater",
-      "start": "2026-12-15T01:30:00Z",
-      "end": "2026-12-15T04:30:00+00:00",
-      "price": "$",
-      "tentpole": false,
-      "sources": [
-        {
-          "name": "Ticketmaster",
-          "url": "https://www.ticketweb.com/event/vince-giordano-and-the-nighthawks-birdland-theater-tickets/15006513"
-        },
-        {
-          "name": "Ticketmaster",
-          "url": "https://www.ticketweb.com/event/vince-giordano-and-the-nighthawks-birdland-theater-tickets/15006553"
-        }
-      ],
-      "description": "Live show at Birdland Theater on Tuesday, Dec 15 at 6:30 PM. Tickets via Ticketmaster, from $25\u2013$46."
-    },
-    {
-      "id": "e-968125caf9",
-      "title": "Your Old Droog",
-      "category": "stagesound",
-      "subcategory": "concerts",
-      "tags": [
-        "g-hiphop"
-      ],
-      "neighborhood": "les",
-      "borough": "manhattan",
-      "venue": "Mercury Lounge",
-      "start": "2026-12-15T02:00:00Z",
-      "end": "2026-12-15T05:00:00+00:00",
-      "price": "$$",
-      "tentpole": false,
-      "sources": [
-        {
-          "name": "Ticketmaster",
-          "url": "https://www.ticketmaster.com/your-old-droog-new-york-new-york-12-14-2026/event/00006550CAC9DEC8"
-        }
-      ],
-      "description": "Live show at Mercury Lounge on Monday, Dec 14 at 10:00 PM. Tickets via Ticketmaster."
-    },
-    {
-      "id": "e-484b58a139",
-      "title": "Christian Apuzzo Band",
-      "category": "stagesound",
-      "subcategory": "concerts",
-      "tags": [
-        "music"
-      ],
-      "neighborhood": "midtownE",
-      "borough": "manhattan",
-      "venue": "Lucinda's",
-      "start": "2026-12-15T02:00:00Z",
-      "end": "2026-12-15T05:00:00+00:00",
-      "price": "$",
-      "tentpole": false,
-      "sources": [
-        {
-          "name": "Ticketmaster",
-          "url": "https://www.ticketweb.com/event/christian-apuzzo-band-lucindas-tickets/15109213"
-        }
-      ],
-      "description": "Live show at Lucinda's on Monday, Dec 14 at 10:00 PM. Tickets via Ticketmaster, from $0\u2013$0."
-    },
-    {
-      "id": "e-6e154f4a1e",
-      "title": "Pasquale Grasso Trio",
-      "category": "stagesound",
-      "subcategory": "concerts",
-      "tags": [
-        "g-jazz"
-      ],
-      "neighborhood": "midtownE",
-      "borough": "manhattan",
-      "venue": "Mezzrow",
-      "start": "2026-12-15T02:00:00Z",
-      "end": "2026-12-15T05:00:00+00:00",
-      "price": "$$",
-      "tentpole": false,
-      "sources": [
-        {
-          "name": "Ticketmaster",
-          "url": "https://www.ticketweb.com/event/pasquale-grasso-trio-mezzrow-tickets/14387734"
-        },
-        {
-          "name": "Ticketmaster",
-          "url": "https://www.ticketweb.com/event/pasquale-grasso-trio-mezzrow-tickets/14387624"
-        }
-      ],
-      "description": "Live show at Mezzrow on Monday, Dec 14 at 10:00 PM. Tickets via Ticketmaster, from $44\u2013$44."
-    },
-    {
-      "id": "e-57a4ab196d",
-      "title": "Eric Lewis Trio",
-      "category": "stagesound",
-      "subcategory": "concerts",
-      "tags": [
-        "g-jazz"
-      ],
-      "neighborhood": "midtownE",
-      "borough": "manhattan",
-      "venue": "Smalls Jazz Club",
-      "start": "2026-12-15T02:00:00Z",
-      "end": "2026-12-15T05:00:00+00:00",
-      "price": "$$",
-      "tentpole": false,
-      "sources": [
-        {
-          "name": "Ticketmaster",
-          "url": "https://www.ticketweb.com/event/eric-lewis-trio-smalls-jazz-club-tickets/14388924"
-        },
-        {
-          "name": "Ticketmaster",
-          "url": "https://www.ticketweb.com/event/eric-lewis-trio-smalls-jazz-club-tickets/14389664"
-        }
-      ],
-      "description": "Live show at Smalls Jazz Club on Monday, Dec 14 at 10:00 PM. Tickets via Ticketmaster, from $44\u2013$44."
-    },
-    {
-      "id": "e-794f4a8628",
-      "title": "Benny Benack Quintet",
-      "category": "stagesound",
-      "subcategory": "concerts",
-      "tags": [
-        "g-jazz"
-      ],
-      "neighborhood": "midtownE",
-      "borough": "manhattan",
-      "venue": "Jazzcultural",
-      "start": "2026-12-15T02:00:00Z",
-      "end": "2026-12-15T05:00:00+00:00",
-      "price": "$$",
-      "tentpole": false,
-      "sources": [
-        {
-          "name": "Ticketmaster",
-          "url": "https://www.ticketweb.com/event/benny-benack-quintet-jazzcultural-tickets/14382144"
-        }
-      ],
-      "description": "Live show at Jazzcultural on Monday, Dec 14 at 10:00 PM. Tickets via Ticketmaster, from $44\u2013$44."
-    },
-    {
-      "id": "e-c1677632e0",
-      "title": "Jim Caruso's Cast Party with Billy Stritch",
-      "category": "stagesound",
-      "subcategory": "concerts",
-      "tags": [
-        "music"
-      ],
-      "neighborhood": "midtownE",
-      "borough": "manhattan",
-      "venue": "Birdland Jazz Club",
-      "start": "2026-12-15T02:30:00Z",
-      "end": "2026-12-15T05:30:00+00:00",
-      "price": "$",
-      "tentpole": false,
-      "sources": [
-        {
-          "name": "Ticketmaster",
-          "url": "https://www.ticketweb.com/event/jim-carusos-cast-party-with-birdland-jazz-club-tickets/14284014"
-        }
-      ],
-      "description": "Live show at Birdland Jazz Club on Monday, Dec 14 at 10:30 PM. Tickets via Ticketmaster, from $0\u2013$0."
-    },
-    {
-      "id": "e-9e6d0e150a",
-      "title": "Chris Botti",
-      "category": "stagesound",
-      "subcategory": "concerts",
-      "tags": [
-        "g-jazz"
-      ],
-      "neighborhood": "westvillage",
-      "borough": "manhattan",
-      "venue": "Blue Note Jazz Club",
-      "start": "2026-12-15T02:30:00Z",
-      "end": "2026-12-15T05:30:00+00:00",
-      "price": "$$$",
-      "tentpole": false,
-      "sources": [
-        {
-          "name": "Ticketmaster",
-          "url": "https://www.ticketweb.com/event/chris-botti-blue-note-jazz-club-tickets/14237994"
-        }
-      ],
-      "description": "Live show at Blue Note Jazz Club on Monday, Dec 14 at 10:30 PM. Tickets via Ticketmaster, from $89\u2013$272."
-    },
-    {
-      "id": "e-b901cc6ea3",
-      "title": "Vince Giordano",
-      "category": "stagesound",
-      "subcategory": "concerts",
-      "tags": [
-        "music"
-      ],
-      "neighborhood": "midtownE",
-      "borough": "manhattan",
-      "venue": "Birdland",
-      "start": "2026-12-15T22:30:00Z",
-      "end": "2026-12-16T01:30:00+00:00",
-      "price": "$$",
-      "tentpole": false,
-      "sources": [
-        {
-          "name": "Ticketmaster",
-          "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAvdAz"
-        }
-      ],
-      "description": "Live show at Birdland on Tuesday, Dec 15 at 6:30 PM. Tickets via Ticketmaster."
-    },
-    {
-      "id": "e-fc4235eb28",
-      "title": "James Bruner",
-      "category": "stagesound",
-      "subcategory": "concerts",
-      "tags": [
-        "g-indie"
-      ],
-      "neighborhood": "les",
-      "borough": "manhattan",
-      "venue": "Mercury Lounge",
-      "start": "2026-12-15T23:00:00Z",
-      "end": "2026-12-16T02:00:00+00:00",
-      "price": "$$",
-      "tentpole": false,
-      "sources": [
-        {
-          "name": "Ticketmaster",
-          "url": "https://www.ticketmaster.com/james-bruner-new-york-new-york-12-15-2026/event/00006566F0C177FE"
-        }
-      ],
-      "description": "Live show at Mercury Lounge on Tuesday, Dec 15 at 7:00 PM. Tickets via Ticketmaster."
-    },
-    {
       "id": "e-6fdca3bcb9",
       "title": "Steve Ash Trio",
       "category": "stagesound",
@@ -5764,60 +5495,6 @@
         }
       ],
       "description": "Live show at Smalls Jazz Club on Tuesday, Dec 15 at 7:00 PM. Tickets via Ticketmaster, from $44\u2013$44."
-    },
-    {
-      "id": "e-e129edc575",
-      "title": "A Christmas Carol",
-      "category": "stagesound",
-      "subcategory": "concerts",
-      "tags": [
-        "music"
-      ],
-      "neighborhood": "midtownE",
-      "borough": "manhattan",
-      "venue": "Perelman Performing Arts Center",
-      "start": "2026-12-16T00:00:00Z",
-      "end": "2026-12-16T03:00:00+00:00",
-      "price": "$$",
-      "tentpole": false,
-      "sources": [
-        {
-          "name": "Ticketmaster",
-          "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAZ67J"
-        },
-        {
-          "name": "Ticketmaster",
-          "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAZyoO"
-        }
-      ],
-      "description": "Live show at Perelman Performing Arts Center on Wednesday, Dec 16 at 2:00 PM. Tickets via Ticketmaster."
-    },
-    {
-      "id": "e-a6b93afda3",
-      "title": "Stacey Kent",
-      "category": "stagesound",
-      "subcategory": "concerts",
-      "tags": [
-        "music"
-      ],
-      "neighborhood": "midtownE",
-      "borough": "manhattan",
-      "venue": "Birdland",
-      "start": "2026-12-16T00:00:00Z",
-      "end": "2026-12-16T03:00:00+00:00",
-      "price": "$$",
-      "tentpole": false,
-      "sources": [
-        {
-          "name": "Ticketmaster",
-          "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAvZ_b"
-        },
-        {
-          "name": "Ticketmaster",
-          "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAveAK"
-        }
-      ],
-      "description": "Live show at Birdland on Tuesday, Dec 15 at 10:30 PM. Tickets via Ticketmaster."
     },
     {
       "id": "e-73d3297e0e",
@@ -5913,7 +5590,7 @@
           "url": "https://www.ticketweb.com/event/stacey-kent-birdland-jazz-club-tickets/15005793"
         }
       ],
-      "description": "Live show at Birdland Jazz Club on Tuesday, Dec 15 at 10:30 PM. Tickets via Ticketmaster, from $46\u2013$56."
+      "description": "Live show at Birdland Jazz Club on Tuesday, Dec 15 at 10:30 PM. Tickets via Ticketmaster, from $0\u2013$0."
     },
     {
       "id": "e-fbf8a90c17",
@@ -6143,7 +5820,7 @@
       "venue": "Birdland Theater",
       "start": "2026-12-16T01:30:00Z",
       "end": "2026-12-16T04:30:00+00:00",
-      "price": "$$",
+      "price": "$",
       "tentpole": false,
       "sources": [
         {
@@ -6151,7 +5828,7 @@
           "url": "https://www.ticketweb.com/event/vince-giordano-and-the-nighthawks-birdland-theater-tickets/15006493"
         }
       ],
-      "description": "Live show at Birdland Theater on Tuesday, Dec 15 at 9:30 PM. Tickets via Ticketmaster, from $25\u2013$46."
+      "description": "Live show at Birdland Theater on Tuesday, Dec 15 at 9:30 PM. Tickets via Ticketmaster, from $0\u2013$0."
     },
     {
       "id": "e-356f2fb117",
@@ -6252,6 +5929,29 @@
         }
       ],
       "description": "Live show at Smalls Jazz Club on Tuesday, Dec 15 at 10:00 PM. Tickets via Ticketmaster, from $44\u2013$44."
+    },
+    {
+      "id": "e-e129edc575",
+      "title": "A Christmas Carol",
+      "category": "stagesound",
+      "subcategory": "concerts",
+      "tags": [
+        "music"
+      ],
+      "neighborhood": "midtownE",
+      "borough": "manhattan",
+      "venue": "Perelman Performing Arts Center",
+      "start": "2026-12-16T18:00:00Z",
+      "end": "2026-12-16T21:00:00+00:00",
+      "price": "$$",
+      "tentpole": false,
+      "sources": [
+        {
+          "name": "Ticketmaster",
+          "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAZyoO"
+        }
+      ],
+      "description": "Live show at Perelman Performing Arts Center on Wednesday, Dec 16 at 2:00 PM. Tickets via Ticketmaster."
     },
     {
       "id": "e-764cc77f76",
@@ -6926,6 +6626,29 @@
       "description": "Live show at Wild Horses on Thursday, Dec 17 at 7:00 PM. Tickets via Ticketmaster, from $0\u2013$0."
     },
     {
+      "id": "e-c48708ce0c",
+      "title": "The West Side Cowboys",
+      "category": "stagesound",
+      "subcategory": "concerts",
+      "tags": [
+        "music"
+      ],
+      "neighborhood": "midtownE",
+      "borough": "manhattan",
+      "venue": "Lucinda's",
+      "start": "2026-12-17T23:00:00Z",
+      "end": "2026-12-18T02:00:00+00:00",
+      "price": "$",
+      "tentpole": false,
+      "sources": [
+        {
+          "name": "Ticketmaster",
+          "url": "https://www.ticketweb.com/event/the-west-side-cowboys-lucindas-tickets/15116783"
+        }
+      ],
+      "description": "Live show at Lucinda's on Thursday, Dec 17 at 7:00 PM. Tickets via Ticketmaster, from $0\u2013$0."
+    },
+    {
       "id": "e-470f380d3a",
       "title": "Eric Comstock / Barbara Fasano Quartet",
       "category": "stagesound",
@@ -7116,6 +6839,29 @@
         }
       ],
       "description": "Live show at Birdland Jazz Club on Thursday, Dec 17 at 10:30 PM. Tickets via Ticketmaster, from $46\u2013$56."
+    },
+    {
+      "id": "e-c0d7609bb7",
+      "title": "Gang Green, Drunken Rampage, Hated",
+      "category": "stagesound",
+      "subcategory": "concerts",
+      "tags": [
+        "g-indie"
+      ],
+      "neighborhood": "midtownE",
+      "borough": "manhattan",
+      "venue": "B Scene",
+      "start": "2026-12-18T00:00:00Z",
+      "end": "2026-12-18T03:00:00+00:00",
+      "price": "$$",
+      "tentpole": false,
+      "sources": [
+        {
+          "name": "Ticketmaster",
+          "url": "https://www.ticketweb.com/event/gang-green-drunken-rampage-hated-b-scene-tickets/15063833"
+        }
+      ],
+      "description": "Live show at B Scene on Thursday, Dec 17 at 8:00 PM. Tickets via Ticketmaster, from $26\u2013$26."
     },
     {
       "id": "e-050a89c65d",
@@ -7963,6 +7709,29 @@
       "description": "Live show at Beacon Theatre on Friday, Dec 18 at 9:00 PM. Tickets via Ticketmaster."
     },
     {
+      "id": "e-c7b84c72c6",
+      "title": "Xaviersobased",
+      "category": "stagesound",
+      "subcategory": "concerts",
+      "tags": [
+        "g-hiphop"
+      ],
+      "neighborhood": "eastvillage",
+      "borough": "manhattan",
+      "venue": "Webster Hall",
+      "start": "2026-12-19T01:00:00Z",
+      "end": "2026-12-19T04:00:00+00:00",
+      "price": "$$",
+      "tentpole": false,
+      "sources": [
+        {
+          "name": "Ticketmaster",
+          "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7OkPF"
+        }
+      ],
+      "description": "Live show at Webster Hall on Friday, Dec 18 at 9:00 PM. Tickets via Ticketmaster."
+    },
+    {
       "id": "e-3511020e25",
       "title": "The Cropsey Records Christmas Rumble - SBCW WRESTLING, Contract, SAMSARA, Uncle Skunk (18+ Event)",
       "category": "stagesound",
@@ -7991,7 +7760,7 @@
       "category": "stagesound",
       "subcategory": "concerts",
       "tags": [
-        "music"
+        "g-hiphop"
       ],
       "neighborhood": "eastvillage",
       "borough": "manhattan",
@@ -8267,7 +8036,7 @@
       "venue": "Cutting Room",
       "start": "2026-12-19T02:30:00Z",
       "end": "2026-12-19T05:30:00+00:00",
-      "price": "$$",
+      "price": "$",
       "tentpole": false,
       "sources": [
         {
@@ -8275,7 +8044,7 @@
           "url": "https://www.ticketweb.com/event/90s-holiday-party-w-stiflers-cutting-room-tickets/14403074"
         }
       ],
-      "description": "Live show at Cutting Room on Friday, Dec 18 at 10:30 PM. Tickets via Ticketmaster, from $20\u2013$47."
+      "description": "Live show at Cutting Room on Friday, Dec 18 at 10:30 PM. Tickets via Ticketmaster, from $20\u2013$26."
     },
     {
       "id": "e-7885bf6467",
@@ -9231,7 +9000,7 @@
       "venue": "Birdland Jazz Club",
       "start": "2026-12-20T22:30:00Z",
       "end": "2026-12-21T01:30:00+00:00",
-      "price": "$$",
+      "price": "$",
       "tentpole": false,
       "sources": [
         {
@@ -9239,7 +9008,7 @@
           "url": "https://www.ticketweb.com/event/a-swinging-birdland-christmas-birdland-jazz-club-tickets/15005833"
         }
       ],
-      "description": "Live show at Birdland Jazz Club on Sunday, Dec 20 at 6:30 PM. Tickets via Ticketmaster, from $46\u2013$82."
+      "description": "Live show at Birdland Jazz Club on Sunday, Dec 20 at 6:30 PM. Tickets via Ticketmaster, from $0\u2013$0."
     },
     {
       "id": "e-893de6e81a",
@@ -9701,6 +9470,290 @@
         }
       ],
       "description": "Live show at Smalls Jazz Club on Monday, Dec 21 at 7:00 PM. Tickets via Ticketmaster, from $44\u2013$44."
+    },
+    {
+      "id": "e-48719ff2a0",
+      "title": "Vince Giordano and the Nighthawks",
+      "category": "stagesound",
+      "subcategory": "concerts",
+      "tags": [
+        "g-jazz"
+      ],
+      "neighborhood": "midtownE",
+      "borough": "manhattan",
+      "venue": "Birdland Theater",
+      "start": "2026-12-22T00:00:00Z",
+      "end": "2026-12-22T03:00:00+00:00",
+      "price": "$$",
+      "tentpole": false,
+      "sources": [
+        {
+          "name": "Ticketmaster",
+          "url": "https://www.ticketweb.com/event/vince-giordano-and-the-nighthawks-birdland-theater-tickets/15006573"
+        },
+        {
+          "name": "Ticketmaster",
+          "url": "https://www.ticketweb.com/event/vince-giordano-and-the-nighthawks-birdland-theater-tickets/15006633"
+        }
+      ],
+      "description": "Live show at Birdland Theater on Monday, Dec 21 at 10:30 PM. Tickets via Ticketmaster, from $25\u2013$56."
+    },
+    {
+      "id": "e-790b5fa0f9",
+      "title": "Chris Botti",
+      "category": "stagesound",
+      "subcategory": "concerts",
+      "tags": [
+        "g-jazz"
+      ],
+      "neighborhood": "westvillage",
+      "borough": "manhattan",
+      "venue": "Blue Note Jazz Club",
+      "start": "2026-12-22T00:00:00Z",
+      "end": "2026-12-22T03:00:00+00:00",
+      "price": "$$$",
+      "tentpole": false,
+      "sources": [
+        {
+          "name": "Ticketmaster",
+          "url": "https://www.ticketweb.com/event/chris-botti-blue-note-jazz-club-tickets/14238014"
+        }
+      ],
+      "description": "Live show at Blue Note Jazz Club on Monday, Dec 21 at 8:00 PM. Tickets via Ticketmaster, from $89\u2013$272."
+    },
+    {
+      "id": "e-0465d9a6bb",
+      "title": "Stella Cole & The Sinfonietta: Merry Christmas Darling",
+      "category": "stagesound",
+      "subcategory": "concerts",
+      "tags": [
+        "g-jazz"
+      ],
+      "neighborhood": "midtownW",
+      "borough": "manhattan",
+      "venue": "Town Hall",
+      "start": "2026-12-22T00:00:00Z",
+      "end": "2026-12-22T03:00:00+00:00",
+      "price": "$$",
+      "tentpole": false,
+      "sources": [
+        {
+          "name": "Ticketmaster",
+          "url": "https://www.ticketmaster.com/stella-cole-the-sinfonietta-merry-christmas-new-york-new-york-12-21-2026/event/030064FCB7AD2987"
+        }
+      ],
+      "description": "Live show at Town Hall on Monday, Dec 21 at 8:00 PM. Tickets via Ticketmaster."
+    },
+    {
+      "id": "e-cfb318426f",
+      "title": "Spike Wilner Trio",
+      "category": "stagesound",
+      "subcategory": "concerts",
+      "tags": [
+        "g-jazz"
+      ],
+      "neighborhood": "midtownE",
+      "borough": "manhattan",
+      "venue": "Mezzrow",
+      "start": "2026-12-22T00:30:00Z",
+      "end": "2026-12-22T03:30:00+00:00",
+      "price": "$$",
+      "tentpole": false,
+      "sources": [
+        {
+          "name": "Ticketmaster",
+          "url": "https://www.ticketweb.com/event/spike-wilner-trio-mezzrow-tickets/14388034"
+        }
+      ],
+      "description": "Live show at Mezzrow on Monday, Dec 21 at 8:30 PM. Tickets via Ticketmaster, from $44\u2013$44."
+    },
+    {
+      "id": "e-5526905f46",
+      "title": "Rob Garcia Quintet",
+      "category": "stagesound",
+      "subcategory": "concerts",
+      "tags": [
+        "g-jazz"
+      ],
+      "neighborhood": "midtownE",
+      "borough": "manhattan",
+      "venue": "Smalls Jazz Club",
+      "start": "2026-12-22T00:30:00Z",
+      "end": "2026-12-22T03:30:00+00:00",
+      "price": "$$",
+      "tentpole": false,
+      "sources": [
+        {
+          "name": "Ticketmaster",
+          "url": "https://www.ticketweb.com/event/rob-garcia-quintet-smalls-jazz-club-tickets/14389464"
+        }
+      ],
+      "description": "Live show at Smalls Jazz Club on Monday, Dec 21 at 8:30 PM. Tickets via Ticketmaster, from $44\u2013$44."
+    },
+    {
+      "id": "e-c81a70b5d5",
+      "title": "The DIVA Jazz Orchestra w. Susan Giles and Hailey Brinnel",
+      "category": "stagesound",
+      "subcategory": "concerts",
+      "tags": [
+        "g-jazz"
+      ],
+      "neighborhood": "midtownE",
+      "borough": "manhattan",
+      "venue": "Jazzcultural",
+      "start": "2026-12-22T00:30:00Z",
+      "end": "2026-12-22T03:30:00+00:00",
+      "price": "$$",
+      "tentpole": false,
+      "sources": [
+        {
+          "name": "Ticketmaster",
+          "url": "https://www.ticketweb.com/event/the-diva-jazz-orchestra-w-jazzcultural-tickets/14382334"
+        },
+        {
+          "name": "Ticketmaster",
+          "url": "https://www.ticketweb.com/event/the-diva-jazz-orchestra-w-jazzcultural-tickets/14382154"
+        }
+      ],
+      "description": "Live show at Jazzcultural on Monday, Dec 21 at 10:00 PM. Tickets via Ticketmaster, from $44\u2013$44."
+    },
+    {
+      "id": "e-672b2828ff",
+      "title": "Live Piano Karaoke With Leslie Goshko",
+      "category": "stagesound",
+      "subcategory": "concerts",
+      "tags": [
+        "music"
+      ],
+      "neighborhood": "midtownE",
+      "borough": "manhattan",
+      "venue": "Wild Horses",
+      "start": "2026-12-22T01:00:00Z",
+      "end": "2026-12-22T04:00:00+00:00",
+      "price": "$",
+      "tentpole": false,
+      "sources": [
+        {
+          "name": "Ticketmaster",
+          "url": "https://www.ticketweb.com/event/live-piano-karaoke-with-leslie-wild-horses-tickets/15075373"
+        }
+      ],
+      "description": "Live show at Wild Horses on Monday, Dec 21 at 9:00 PM. Tickets via Ticketmaster, from $0\u2013$0."
+    },
+    {
+      "id": "e-d1656c6e0b",
+      "title": "A Swinging Birdland Christmas",
+      "category": "stagesound",
+      "subcategory": "concerts",
+      "tags": [
+        "music"
+      ],
+      "neighborhood": "midtownE",
+      "borough": "manhattan",
+      "venue": "Birdland Jazz Club",
+      "start": "2026-12-22T01:30:00Z",
+      "end": "2026-12-22T04:30:00+00:00",
+      "price": "$$",
+      "tentpole": false,
+      "sources": [
+        {
+          "name": "Ticketmaster",
+          "url": "https://www.ticketweb.com/event/a-swinging-birdland-christmas-birdland-jazz-club-tickets/15005853"
+        }
+      ],
+      "description": "Live show at Birdland Jazz Club on Monday, Dec 21 at 9:30 PM. Tickets via Ticketmaster, from $46\u2013$82."
+    },
+    {
+      "id": "e-f3eb3f72aa",
+      "title": "Mevius",
+      "category": "stagesound",
+      "subcategory": "concerts",
+      "tags": [
+        "music"
+      ],
+      "neighborhood": "les",
+      "borough": "manhattan",
+      "venue": "Mercury Lounge",
+      "start": "2026-12-22T02:00:00Z",
+      "end": "2026-12-22T05:00:00+00:00",
+      "price": "$$",
+      "tentpole": false,
+      "sources": [
+        {
+          "name": "Ticketmaster",
+          "url": "https://www.ticketmaster.com/mevius-new-york-new-york-12-21-2026/event/00006584A5AF9D5B"
+        }
+      ],
+      "description": "Live show at Mercury Lounge on Monday, Dec 21 at 10:00 PM. Tickets via Ticketmaster."
+    },
+    {
+      "id": "e-0e6e075340",
+      "title": "Jesse Green Trio",
+      "category": "stagesound",
+      "subcategory": "concerts",
+      "tags": [
+        "g-jazz"
+      ],
+      "neighborhood": "midtownE",
+      "borough": "manhattan",
+      "venue": "Mezzrow",
+      "start": "2026-12-22T02:00:00Z",
+      "end": "2026-12-22T05:00:00+00:00",
+      "price": "$$",
+      "tentpole": false,
+      "sources": [
+        {
+          "name": "Ticketmaster",
+          "url": "https://www.ticketweb.com/event/jesse-green-trio-mezzrow-tickets/14387894"
+        }
+      ],
+      "description": "Live show at Mezzrow on Monday, Dec 21 at 10:00 PM. Tickets via Ticketmaster, from $44\u2013$44."
+    },
+    {
+      "id": "e-368bae339f",
+      "title": "Mike Ledonne Quartet",
+      "category": "stagesound",
+      "subcategory": "concerts",
+      "tags": [
+        "g-jazz"
+      ],
+      "neighborhood": "midtownE",
+      "borough": "manhattan",
+      "venue": "Smalls Jazz Club",
+      "start": "2026-12-22T02:00:00Z",
+      "end": "2026-12-22T05:00:00+00:00",
+      "price": "$$",
+      "tentpole": false,
+      "sources": [
+        {
+          "name": "Ticketmaster",
+          "url": "https://www.ticketweb.com/event/mike-ledonne-quartet-smalls-jazz-club-tickets/14389174"
+        }
+      ],
+      "description": "Live show at Smalls Jazz Club on Monday, Dec 21 at 10:00 PM. Tickets via Ticketmaster, from $44\u2013$44."
+    },
+    {
+      "id": "e-10a07a8e51",
+      "title": "Vince Giordano",
+      "category": "stagesound",
+      "subcategory": "concerts",
+      "tags": [
+        "music"
+      ],
+      "neighborhood": "midtownE",
+      "borough": "manhattan",
+      "venue": "Birdland",
+      "start": "2026-12-22T02:30:00Z",
+      "end": "2026-12-22T05:30:00+00:00",
+      "price": "$$",
+      "tentpole": false,
+      "sources": [
+        {
+          "name": "Ticketmaster",
+          "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAv9-3"
+        }
+      ],
+      "description": "Live show at Birdland on Monday, Dec 21 at 10:30 PM. Tickets via Ticketmaster."
     }
   ]
 }
