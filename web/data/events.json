@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T15:49:10.704501-04:00",
+  "generated_at": "2026-12-29T12:58:15.128824-04:00",
   "events": [
     {
       "id": "e-79c61f6e7c",
@@ -670,126 +670,6 @@
         }
       ],
       "description": "Rotating selection of American art from the Whitney's permanent collection. Free admission on Friday nights."
-    },
-    {
-      "id": "e-24f79faad8",
-      "title": "Union Square Holiday Market 2026",
-      "category": "outabout",
-      "subcategory": "street-fairs",
-      "tags": [
-        "free",
-        "outdoor"
-      ],
-      "neighborhood": "gramercy",
-      "borough": "manhattan",
-      "venue": "Union Square Park: South Plaza",
-      "start": "2026-12-28T00:00:00.000-04:00",
-      "end": "2026-12-28T23:55:00.000-04:00",
-      "price": "free",
-      "tentpole": false,
-      "sources": [
-        {
-          "name": "NYC Open Data",
-          "url": "https://data.cityofnewyork.us/d/tvpp-9vvx"
-        }
-      ],
-      "description": "A special event hosted by Parks Department. Takes place Monday, Dec 28, 12:00 AM\u201311:55 PM at Union Square Park: South Plaza."
-    },
-    {
-      "id": "e-dda9a8c164",
-      "title": "NYE x America 250 Activation",
-      "category": "outabout",
-      "subcategory": "street-fairs",
-      "tags": [
-        "free",
-        "outdoor"
-      ],
-      "neighborhood": "midtownW",
-      "borough": "manhattan",
-      "venue": "Times Square: 42/43 Broadway Pedestrian Plaza (Times Sq) BROADWAY between WEST   42 STREET and WEST   43 STREET",
-      "start": "2026-12-28T00:01:00.000-04:00",
-      "end": "2026-12-28T19:00:00.000-04:00",
-      "price": "free",
-      "tentpole": false,
-      "sources": [
-        {
-          "name": "NYC Open Data",
-          "url": "https://data.cityofnewyork.us/d/tvpp-9vvx"
-        }
-      ],
-      "description": "A plaza partner event hosted by Street Activity Permit Office. Takes place Monday, Dec 28, 12:01 AM\u20137:00 PM at Times Square: 42/43 Broadway Pedestrian Plaza (Times Sq) BROADWAY between WEST   42 STREET and WEST   43 STREET."
-    },
-    {
-      "id": "e-fde29a4da1",
-      "title": "Tienda de Pueblo",
-      "category": "outabout",
-      "subcategory": "street-fairs",
-      "tags": [
-        "free",
-        "outdoor"
-      ],
-      "neighborhood": "eastvillage",
-      "borough": "outer",
-      "venue": "34 AVENUE between 77 STREET and 78 STREET",
-      "start": "2026-12-28T07:00:00.000-04:00",
-      "end": "2026-12-28T12:00:00.000-04:00",
-      "price": "free",
-      "tentpole": false,
-      "sources": [
-        {
-          "name": "NYC Open Data",
-          "url": "https://data.cityofnewyork.us/d/tvpp-9vvx"
-        }
-      ],
-      "description": "A open street partner event hosted by Street Activity Permit Office. Takes place Monday, Dec 28, 7:00 AM\u201312:00 PM at 34 AVENUE between 77 STREET and 78 STREET."
-    },
-    {
-      "id": "e-3c946d6ab9",
-      "title": "SAIL Structure at Lou Gehrig Plaza",
-      "category": "outabout",
-      "subcategory": "street-fairs",
-      "tags": [
-        "free",
-        "outdoor"
-      ],
-      "neighborhood": "midtownE",
-      "borough": "manhattan",
-      "venue": "Lou Gehrig Plaza: Lou Gehrig Plaza E. 161st Street between Walton Ave and Grand Concourse",
-      "start": "2026-12-28T09:00:00.000-04:00",
-      "end": "2026-12-28T16:00:00.000-04:00",
-      "price": "free",
-      "tentpole": false,
-      "sources": [
-        {
-          "name": "NYC Open Data",
-          "url": "https://data.cityofnewyork.us/d/tvpp-9vvx"
-        }
-      ],
-      "description": "A plaza partner event hosted by Street Activity Permit Office. Takes place Monday, Dec 28, 9:00 AM\u20134:00 PM at Lou Gehrig Plaza: Lou Gehrig Plaza E. 161st Street between Walton Ave and Grand Concourse."
-    },
-    {
-      "id": "e-767a71efa8",
-      "title": "Good Riddance Day",
-      "category": "outabout",
-      "subcategory": "street-fairs",
-      "tags": [
-        "free",
-        "outdoor"
-      ],
-      "neighborhood": "midtownW",
-      "borough": "manhattan",
-      "venue": "Times Square: 42/43 Broadway Pedestrian Plaza (Times Sq) BROADWAY between WEST   42 STREET and WEST   43 STREET",
-      "start": "2026-12-28T12:00:00.000-04:00",
-      "end": "2026-12-28T13:00:00.000-04:00",
-      "price": "free",
-      "tentpole": false,
-      "sources": [
-        {
-          "name": "NYC Open Data",
-          "url": "https://data.cityofnewyork.us/d/tvpp-9vvx"
-        }
-      ],
-      "description": "A plaza partner event hosted by Street Activity Permit Office. Takes place Monday, Dec 28, 12:00 PM\u20131:00 PM at Times Square: 42/43 Broadway Pedestrian Plaza (Times Sq) BROADWAY between WEST   42 STREET and WEST   43 STREET."
     },
     {
       "id": "e-2f3b975f62",
@@ -4406,6 +4286,29 @@
       "description": "A special event hosted by Parks Department. Takes place Tuesday, Jan 26, 8:00 AM\u201311:00 AM at Shore Road Park: 79th St Lawn."
     },
     {
+      "id": "e-884170602d",
+      "title": "NYRR Open Run at Shore Road Park",
+      "category": "outabout",
+      "subcategory": "festival",
+      "tags": [
+        "outdoor"
+      ],
+      "neighborhood": "williamsburg",
+      "borough": "outer",
+      "venue": "Shore Road Park: 79th St Lawn",
+      "start": "2027-01-27T08:00:00.000-04:00",
+      "end": "2027-01-27T11:00:00.000-04:00",
+      "price": "free",
+      "tentpole": false,
+      "sources": [
+        {
+          "name": "NYC Open Data",
+          "url": "https://data.cityofnewyork.us/d/tvpp-9vvx"
+        }
+      ],
+      "description": "A special event hosted by Parks Department. Takes place Wednesday, Jan 27, 8:00 AM\u201311:00 AM at Shore Road Park: 79th St Lawn."
+    },
+    {
       "id": "e-ec9da03eaf",
       "title": "Hiking Club Series: Pelham Bay Central Woodlands",
       "category": "outabout",
@@ -4736,459 +4639,6 @@
         }
       ],
       "description": "A special event hosted by Parks Department. Takes place Sunday, May 30, 10:00 AM\u201312:30 PM at Forest Park: Forest Park Drive (Race)."
-    },
-    {
-      "id": "e-2ea131cf88",
-      "title": "The Midnight Special",
-      "category": "stagesound",
-      "subcategory": "concerts",
-      "tags": [
-        "music"
-      ],
-      "neighborhood": "midtownE",
-      "borough": "manhattan",
-      "venue": "Wild Horses",
-      "start": "2026-12-28T04:55:00Z",
-      "end": "2026-12-28T07:55:00+00:00",
-      "price": "$",
-      "tentpole": false,
-      "sources": [
-        {
-          "name": "Ticketmaster",
-          "url": "https://www.ticketweb.com/event/the-midnight-special-wild-horses-tickets/14320314"
-        }
-      ],
-      "description": "Live show at Wild Horses on Monday, Dec 28 at 12:55 AM. Tickets via Ticketmaster, from $0\u2013$0."
-    },
-    {
-      "id": "e-8e0872ff8d",
-      "title": "The World Famous Harlem Gospel Choir",
-      "category": "stagesound",
-      "subcategory": "concerts",
-      "tags": [
-        "music"
-      ],
-      "neighborhood": "westvillage",
-      "borough": "manhattan",
-      "venue": "Blue Note Jazz Club",
-      "start": "2026-12-28T18:30:00Z",
-      "end": "2026-12-28T21:30:00+00:00",
-      "price": "$$",
-      "tentpole": false,
-      "sources": [
-        {
-          "name": "Ticketmaster",
-          "url": "https://www.ticketweb.com/event/the-world-famous-harlem-gospel-blue-note-jazz-club-tickets/15030353"
-        }
-      ],
-      "description": "Live show at Blue Note Jazz Club on Monday, Dec 28 at 2:30 PM. Tickets via Ticketmaster, from $38\u2013$44."
-    },
-    {
-      "id": "e-c3f8f7fb37",
-      "title": "Vince Giordano and the Nighthawks",
-      "category": "stagesound",
-      "subcategory": "concerts",
-      "tags": [
-        "g-jazz"
-      ],
-      "neighborhood": "midtownE",
-      "borough": "manhattan",
-      "venue": "Birdland Theater",
-      "start": "2026-12-28T22:30:00Z",
-      "end": "2026-12-29T01:30:00+00:00",
-      "price": "$",
-      "tentpole": false,
-      "sources": [
-        {
-          "name": "Ticketmaster",
-          "url": "https://www.ticketweb.com/event/vince-giordano-and-the-nighthawks-birdland-theater-tickets/15006603"
-        }
-      ],
-      "description": "Live show at Birdland Theater on Monday, Dec 28 at 6:30 PM. Tickets via Ticketmaster, from $0\u2013$0."
-    },
-    {
-      "id": "e-c276dfd714",
-      "title": "Alan Broadbent Trio",
-      "category": "stagesound",
-      "subcategory": "concerts",
-      "tags": [
-        "g-jazz"
-      ],
-      "neighborhood": "midtownE",
-      "borough": "manhattan",
-      "venue": "Mezzrow",
-      "start": "2026-12-28T23:00:00Z",
-      "end": "2026-12-29T02:00:00+00:00",
-      "price": "$$",
-      "tentpole": false,
-      "sources": [
-        {
-          "name": "Ticketmaster",
-          "url": "https://www.ticketweb.com/event/alan-broadbent-trio-mezzrow-tickets/14388144"
-        }
-      ],
-      "description": "Live show at Mezzrow on Monday, Dec 28 at 7:00 PM. Tickets via Ticketmaster, from $44\u2013$44."
-    },
-    {
-      "id": "e-6438a426a3",
-      "title": "Eliot Zigmund Quintet",
-      "category": "stagesound",
-      "subcategory": "concerts",
-      "tags": [
-        "g-jazz"
-      ],
-      "neighborhood": "midtownE",
-      "borough": "manhattan",
-      "venue": "Smalls Jazz Club",
-      "start": "2026-12-28T23:00:00Z",
-      "end": "2026-12-29T02:00:00+00:00",
-      "price": "$$",
-      "tentpole": false,
-      "sources": [
-        {
-          "name": "Ticketmaster",
-          "url": "https://www.ticketweb.com/event/eliot-zigmund-quintet-smalls-jazz-club-tickets/14389404"
-        }
-      ],
-      "description": "Live show at Smalls Jazz Club on Monday, Dec 28 at 7:00 PM. Tickets via Ticketmaster, from $44\u2013$44."
-    },
-    {
-      "id": "e-f18c24fb22",
-      "title": "Alphabet City Limits",
-      "category": "stagesound",
-      "subcategory": "concerts",
-      "tags": [
-        "g-folk"
-      ],
-      "neighborhood": "midtownE",
-      "borough": "manhattan",
-      "venue": "Lucinda's",
-      "start": "2026-12-28T23:00:00Z",
-      "end": "2026-12-29T02:00:00+00:00",
-      "price": "$",
-      "tentpole": false,
-      "sources": [
-        {
-          "name": "Ticketmaster",
-          "url": "https://www.ticketweb.com/event/alphabet-city-limits-lucindas-tickets/14443244"
-        }
-      ],
-      "description": "Live show at Lucinda's on Monday, Dec 28 at 7:00 PM. Tickets via Ticketmaster, from $0\u2013$0."
-    },
-    {
-      "id": "e-34dbe3b291",
-      "title": "Chris Botti",
-      "category": "stagesound",
-      "subcategory": "concerts",
-      "tags": [
-        "g-jazz"
-      ],
-      "neighborhood": "westvillage",
-      "borough": "manhattan",
-      "venue": "Blue Note Jazz Club",
-      "start": "2026-12-29T00:00:00Z",
-      "end": "2026-12-29T03:00:00+00:00",
-      "price": "$$$",
-      "tentpole": false,
-      "sources": [
-        {
-          "name": "Ticketmaster",
-          "url": "https://www.ticketweb.com/event/chris-botti-blue-note-jazz-club-tickets/14237694"
-        },
-        {
-          "name": "Ticketmaster",
-          "url": "https://www.ticketweb.com/event/chris-botti-blue-note-jazz-club-tickets/14238054"
-        }
-      ],
-      "description": "Live show at Blue Note Jazz Club on Monday, Dec 28 at 8:00 PM. Tickets via Ticketmaster, from $100\u2013$272."
-    },
-    {
-      "id": "e-e1e5dfefba",
-      "title": "rocknite.ny: The Holiday Special",
-      "category": "stagesound",
-      "subcategory": "concerts",
-      "tags": [
-        "music"
-      ],
-      "neighborhood": "midtownE",
-      "borough": "manhattan",
-      "venue": "Night Club 101",
-      "start": "2026-12-29T00:30:00Z",
-      "end": "2026-12-29T03:30:00+00:00",
-      "price": "$",
-      "tentpole": false,
-      "sources": [
-        {
-          "name": "Ticketmaster",
-          "url": "https://www.ticketweb.com/event/rockniteny-the-holiday-special-night-club-101-tickets/15136393"
-        }
-      ],
-      "description": "Live show at Night Club 101 on Monday, Dec 28 at 8:30 PM. Tickets via Ticketmaster, from $0\u2013$0."
-    },
-    {
-      "id": "e-ee6099530c",
-      "title": "Alan Broadbent Trio",
-      "category": "stagesound",
-      "subcategory": "concerts",
-      "tags": [
-        "g-jazz"
-      ],
-      "neighborhood": "midtownE",
-      "borough": "manhattan",
-      "venue": "Mezzrow",
-      "start": "2026-12-29T00:30:00Z",
-      "end": "2026-12-29T03:30:00+00:00",
-      "price": "$$",
-      "tentpole": false,
-      "sources": [
-        {
-          "name": "Ticketmaster",
-          "url": "https://www.ticketweb.com/event/alan-broadbent-trio-mezzrow-tickets/14387724"
-        }
-      ],
-      "description": "Live show at Mezzrow on Monday, Dec 28 at 8:30 PM. Tickets via Ticketmaster, from $44\u2013$44."
-    },
-    {
-      "id": "e-4f79decef5",
-      "title": "Eliot Zigmund Quintet",
-      "category": "stagesound",
-      "subcategory": "concerts",
-      "tags": [
-        "g-jazz"
-      ],
-      "neighborhood": "midtownE",
-      "borough": "manhattan",
-      "venue": "Smalls Jazz Club",
-      "start": "2026-12-29T00:30:00Z",
-      "end": "2026-12-29T03:30:00+00:00",
-      "price": "$$",
-      "tentpole": false,
-      "sources": [
-        {
-          "name": "Ticketmaster",
-          "url": "https://www.ticketweb.com/event/eliot-zigmund-quintet-smalls-jazz-club-tickets/14389444"
-        }
-      ],
-      "description": "Live show at Smalls Jazz Club on Monday, Dec 28 at 8:30 PM. Tickets via Ticketmaster, from $44\u2013$44."
-    },
-    {
-      "id": "e-3ba1644a99",
-      "title": "Todd Coolman \"Birth of the Cool\" Nonet",
-      "category": "stagesound",
-      "subcategory": "concerts",
-      "tags": [
-        "g-jazz"
-      ],
-      "neighborhood": "midtownE",
-      "borough": "manhattan",
-      "venue": "Jazzcultural",
-      "start": "2026-12-29T00:30:00Z",
-      "end": "2026-12-29T03:30:00+00:00",
-      "price": "$$",
-      "tentpole": false,
-      "sources": [
-        {
-          "name": "Ticketmaster",
-          "url": "https://www.ticketweb.com/event/todd-coolman-birth-of-the-jazzcultural-tickets/14382494"
-        },
-        {
-          "name": "Ticketmaster",
-          "url": "https://www.ticketweb.com/event/todd-coolman-birth-of-the-jazzcultural-tickets/14382364"
-        }
-      ],
-      "description": "Live show at Jazzcultural on Monday, Dec 28 at 10:00 PM. Tickets via Ticketmaster, from $44\u2013$44."
-    },
-    {
-      "id": "e-80fba3c422",
-      "title": "Alex Jean",
-      "category": "stagesound",
-      "subcategory": "concerts",
-      "tags": [
-        "g-hiphop"
-      ],
-      "neighborhood": "midtownE",
-      "borough": "manhattan",
-      "venue": "Sony Hall",
-      "start": "2026-12-29T01:00:00Z",
-      "end": "2026-12-29T04:00:00+00:00",
-      "price": "$$",
-      "tentpole": false,
-      "sources": [
-        {
-          "name": "Ticketmaster",
-          "url": "https://www.ticketmaster.com/alex-jean-new-york-new-york-12-28-2026/event/0000655DD29EDB6F"
-        }
-      ],
-      "description": "Live show at Sony Hall on Monday, Dec 28 at 9:00 PM. Tickets via Ticketmaster."
-    },
-    {
-      "id": "e-52e047697d",
-      "title": "Live Piano Karaoke With Leslie Goshko",
-      "category": "stagesound",
-      "subcategory": "concerts",
-      "tags": [
-        "music"
-      ],
-      "neighborhood": "midtownE",
-      "borough": "manhattan",
-      "venue": "Wild Horses",
-      "start": "2026-12-29T01:00:00Z",
-      "end": "2026-12-29T04:00:00+00:00",
-      "price": "$",
-      "tentpole": false,
-      "sources": [
-        {
-          "name": "Ticketmaster",
-          "url": "https://www.ticketweb.com/event/live-piano-karaoke-with-leslie-wild-horses-tickets/15075423"
-        }
-      ],
-      "description": "Live show at Wild Horses on Monday, Dec 28 at 9:00 PM. Tickets via Ticketmaster, from $0\u2013$0."
-    },
-    {
-      "id": "e-95174b956c",
-      "title": "Vince Giordano and the Nighthawks",
-      "category": "stagesound",
-      "subcategory": "concerts",
-      "tags": [
-        "g-jazz"
-      ],
-      "neighborhood": "midtownE",
-      "borough": "manhattan",
-      "venue": "Birdland Theater",
-      "start": "2026-12-29T01:30:00Z",
-      "end": "2026-12-29T04:30:00+00:00",
-      "price": "$",
-      "tentpole": false,
-      "sources": [
-        {
-          "name": "Ticketmaster",
-          "url": "https://www.ticketweb.com/event/vince-giordano-and-the-nighthawks-birdland-theater-tickets/15006643"
-        }
-      ],
-      "description": "Live show at Birdland Theater on Monday, Dec 28 at 9:30 PM. Tickets via Ticketmaster, from $0\u2013$0."
-    },
-    {
-      "id": "e-42a92157d0",
-      "title": "Vaden Landers",
-      "category": "stagesound",
-      "subcategory": "concerts",
-      "tags": [
-        "music"
-      ],
-      "neighborhood": "midtownE",
-      "borough": "manhattan",
-      "venue": "Lucinda's",
-      "start": "2026-12-29T02:00:00Z",
-      "end": "2026-12-29T05:00:00+00:00",
-      "price": "$",
-      "tentpole": false,
-      "sources": [
-        {
-          "name": "Ticketmaster",
-          "url": "https://www.ticketweb.com/event/vaden-landers-lucindas-tickets/15144003"
-        }
-      ],
-      "description": "Live show at Lucinda's on Monday, Dec 28 at 10:00 PM. Tickets via Ticketmaster, from $0\u2013$0."
-    },
-    {
-      "id": "e-40f46a27b7",
-      "title": "Pasquale Grasso Quartet",
-      "category": "stagesound",
-      "subcategory": "concerts",
-      "tags": [
-        "g-jazz"
-      ],
-      "neighborhood": "midtownE",
-      "borough": "manhattan",
-      "venue": "Mezzrow",
-      "start": "2026-12-29T02:00:00Z",
-      "end": "2026-12-29T05:00:00+00:00",
-      "price": "$$",
-      "tentpole": false,
-      "sources": [
-        {
-          "name": "Ticketmaster",
-          "url": "https://www.ticketweb.com/event/pasquale-grasso-quartet-mezzrow-tickets/14388504"
-        },
-        {
-          "name": "Ticketmaster",
-          "url": "https://www.ticketweb.com/event/pasquale-grasso-quartet-mezzrow-tickets/14388334"
-        }
-      ],
-      "description": "Live show at Mezzrow on Monday, Dec 28 at 10:00 PM. Tickets via Ticketmaster, from $44\u2013$44."
-    },
-    {
-      "id": "e-22194685d3",
-      "title": "Mike Clark Quartet",
-      "category": "stagesound",
-      "subcategory": "concerts",
-      "tags": [
-        "g-jazz"
-      ],
-      "neighborhood": "midtownE",
-      "borough": "manhattan",
-      "venue": "Smalls Jazz Club",
-      "start": "2026-12-29T02:00:00Z",
-      "end": "2026-12-29T05:00:00+00:00",
-      "price": "$$",
-      "tentpole": false,
-      "sources": [
-        {
-          "name": "Ticketmaster",
-          "url": "https://www.ticketweb.com/event/mike-clark-quartet-smalls-jazz-club-tickets/14389454"
-        },
-        {
-          "name": "Ticketmaster",
-          "url": "https://www.ticketweb.com/event/mike-clark-quartet-smalls-jazz-club-tickets/14389374"
-        }
-      ],
-      "description": "Live show at Smalls Jazz Club on Monday, Dec 28 at 10:00 PM. Tickets via Ticketmaster, from $44\u2013$44."
-    },
-    {
-      "id": "e-97d5f53375",
-      "title": "Chris Botti",
-      "category": "stagesound",
-      "subcategory": "concerts",
-      "tags": [
-        "music"
-      ],
-      "neighborhood": "westvillage",
-      "borough": "manhattan",
-      "venue": "Blue Note Jazz Club - NY",
-      "start": "2026-12-29T02:30:00Z",
-      "end": "2026-12-29T05:30:00+00:00",
-      "price": "$$",
-      "tentpole": false,
-      "sources": [
-        {
-          "name": "Ticketmaster",
-          "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7JF_9"
-        }
-      ],
-      "description": "Live show at Blue Note Jazz Club - NY on Monday, Dec 28 at 10:30 PM. Tickets via Ticketmaster."
-    },
-    {
-      "id": "e-ad8811ee2f",
-      "title": "Jim Caruso's Cast Party with Billy Stritch",
-      "category": "stagesound",
-      "subcategory": "concerts",
-      "tags": [
-        "music"
-      ],
-      "neighborhood": "midtownE",
-      "borough": "manhattan",
-      "venue": "Birdland Jazz Club",
-      "start": "2026-12-29T02:30:00Z",
-      "end": "2026-12-29T05:30:00+00:00",
-      "price": "$",
-      "tentpole": false,
-      "sources": [
-        {
-          "name": "Ticketmaster",
-          "url": "https://www.ticketweb.com/event/jim-carusos-cast-party-with-birdland-jazz-club-tickets/14284004"
-        }
-      ],
-      "description": "Live show at Birdland Jazz Club on Monday, Dec 28 at 10:30 PM. Tickets via Ticketmaster, from $0\u2013$0."
     },
     {
       "id": "e-7e077f08a2",
@@ -5549,7 +4999,7 @@
           "url": "https://www.ticketweb.com/event/night-zero-dobbs-dead-phish-cutting-room-tickets/15057223"
         }
       ],
-      "description": "Live show at Cutting Room on Tuesday, Dec 29 at 9:00 PM. Tickets via Ticketmaster, from $34\u2013$34."
+      "description": "Live show at Cutting Room on Tuesday, Dec 29 at 9:00 PM. Tickets via Ticketmaster, from $39\u2013$39."
     },
     {
       "id": "e-afbc0ff13b",
@@ -5580,7 +5030,7 @@
           "url": "https://www.ticketweb.com/event/birdland-big-band-feat-emma-birdland-jazz-club-tickets/15007623"
         }
       ],
-      "description": "Live show at Birdland Jazz Club on Tuesday, Dec 29 at 11:30 PM. Tickets via Ticketmaster, from $46\u2013$56."
+      "description": "Live show at Birdland Jazz Club on Wednesday, Dec 30 at 6:30 PM. Tickets via Ticketmaster, from $0\u2013$0."
     },
     {
       "id": "e-b1300bd22e",
@@ -6056,7 +5506,7 @@
       "venue": "Birdland Jazz Club",
       "start": "2026-12-31T01:30:00Z",
       "end": "2026-12-31T04:30:00+00:00",
-      "price": "$$",
+      "price": "$",
       "tentpole": false,
       "sources": [
         {
@@ -6068,7 +5518,7 @@
           "url": "https://www.ticketweb.com/event/birdland-big-band-feat-emma-birdland-jazz-club-tickets/15007553"
         }
       ],
-      "description": "Live show at Birdland Jazz Club on Wednesday, Dec 30 at 11:30 PM. Tickets via Ticketmaster, from $46\u2013$56."
+      "description": "Live show at Birdland Jazz Club on Wednesday, Dec 30 at 11:30 PM. Tickets via Ticketmaster, from $0\u2013$0."
     },
     {
       "id": "e-7f05227613",
@@ -6344,7 +5794,7 @@
       "venue": "Birdland Jazz Club",
       "start": "2027-01-01T00:00:00Z",
       "end": "2027-01-01T03:00:00+00:00",
-      "price": "$$$",
+      "price": "$",
       "tentpole": false,
       "sources": [
         {
@@ -6352,7 +5802,7 @@
           "url": "https://www.ticketweb.com/event/birdland-big-band-with-special-birdland-jazz-club-tickets/15007753"
         }
       ],
-      "description": "Live show at Birdland Jazz Club on Thursday, Dec 31 at 8:00 PM. Tickets via Ticketmaster, from $56\u2013$108."
+      "description": "Live show at Birdland Jazz Club on Thursday, Dec 31 at 8:00 PM. Tickets via Ticketmaster, from $0\u2013$0."
     },
     {
       "id": "e-a6ffedf0d8",
@@ -6505,8 +5955,8 @@
       "description": "Live show at Birdland Theater on Thursday, Dec 31 at 8:30 PM. Tickets via Ticketmaster, from $108\u2013$159."
     },
     {
-      "id": "e-ee95abb5e6",
-      "title": "Ashley Pezzotti Quintet",
+      "id": "e-64841bc10f",
+      "title": "New Year's Eve Concert - Ashley Pezzotti Quintet",
       "category": "stagesound",
       "subcategory": "concerts",
       "tags": [
@@ -6522,7 +5972,7 @@
       "sources": [
         {
           "name": "Ticketmaster",
-          "url": "https://www.ticketweb.com/event/ashley-pezzotti-quintet-jazzcultural-tickets/14382264"
+          "url": "https://www.ticketweb.com/event/new-years-eve-concert-jazzcultural-tickets/14382264"
         }
       ],
       "description": "Live show at Jazzcultural on Thursday, Dec 31 at 9:00 PM. Tickets via Ticketmaster, from $106\u2013$106."
@@ -7519,6 +6969,29 @@
       "description": "Live show at Perelman Performing Arts Center on Saturday, Jan 2 at 3:00 PM. Tickets via Ticketmaster."
     },
     {
+      "id": "e-6fb800a262",
+      "title": "The Reality Check Experiment: Phish Pre Party",
+      "category": "stagesound",
+      "subcategory": "concerts",
+      "tags": [
+        "music"
+      ],
+      "neighborhood": "midtownE",
+      "borough": "manhattan",
+      "venue": "Bowery Palace",
+      "start": "2027-01-02T20:00:00Z",
+      "end": "2027-01-02T23:00:00+00:00",
+      "price": "$",
+      "tentpole": false,
+      "sources": [
+        {
+          "name": "Ticketmaster",
+          "url": "https://www.ticketweb.com/event/the-reality-check-experiment-phish-bowery-palace-tickets/15145963"
+        }
+      ],
+      "description": "Live show at Bowery Palace on Saturday, Jan 2 at 4:00 PM. Tickets via Ticketmaster, from $12\u2013$12."
+    },
+    {
       "id": "e-0d9d6832bf",
       "title": "The Schwegs, Cenote",
       "category": "stagesound",
@@ -7746,6 +7219,29 @@
       "description": "Live show at David Geffen Hall on Saturday, Jan 2 at 8:30 PM. Tickets via Ticketmaster."
     },
     {
+      "id": "e-282f2909ac",
+      "title": "John Dorney | Besche | Anneke Angstadt",
+      "category": "stagesound",
+      "subcategory": "concerts",
+      "tags": [
+        "music"
+      ],
+      "neighborhood": "midtownE",
+      "borough": "manhattan",
+      "venue": "Bowery Palace",
+      "start": "2027-01-03T00:30:00Z",
+      "end": "2027-01-03T03:30:00+00:00",
+      "price": "$",
+      "tentpole": false,
+      "sources": [
+        {
+          "name": "Ticketmaster",
+          "url": "https://www.ticketweb.com/event/john-dorney-besche-bowery-palace-tickets/15058783"
+        }
+      ],
+      "description": "Live show at Bowery Palace on Saturday, Jan 2 at 8:30 PM. Tickets via Ticketmaster, from $12\u2013$12."
+    },
+    {
       "id": "e-51691741e8",
       "title": "Gary Smulyan Quintet - \"BOSS BARITONES\"",
       "category": "stagesound",
@@ -7840,29 +7336,6 @@
         }
       ],
       "description": "Live show at Sony Hall on Saturday, Jan 2 at 9:00 PM. Tickets via Ticketmaster."
-    },
-    {
-      "id": "e-282f2909ac",
-      "title": "John Dorney | Besche | Anneke Angstadt",
-      "category": "stagesound",
-      "subcategory": "concerts",
-      "tags": [
-        "music"
-      ],
-      "neighborhood": "midtownE",
-      "borough": "manhattan",
-      "venue": "Bowery Palace",
-      "start": "2027-01-03T01:00:00Z",
-      "end": "2027-01-03T04:00:00+00:00",
-      "price": "$",
-      "tentpole": false,
-      "sources": [
-        {
-          "name": "Ticketmaster",
-          "url": "https://www.ticketweb.com/event/john-dorney-besche-bowery-palace-tickets/15058783"
-        }
-      ],
-      "description": "Live show at Bowery Palace on Saturday, Jan 2 at 9:00 PM. Tickets via Ticketmaster, from $12\u2013$12."
     },
     {
       "id": "e-8955275bdd",
@@ -8616,9 +8089,13 @@
         {
           "name": "Ticketmaster",
           "url": "https://www.ticketweb.com/event/the-birdland-latin-jazz-orchestra-birdland-jazz-club-tickets/14331554"
+        },
+        {
+          "name": "Ticketmaster",
+          "url": "https://www.ticketweb.com/event/the-birdland-latin-jazz-orchestra-birdland-jazz-club-tickets/14331624"
         }
       ],
-      "description": "Live show at Birdland Jazz Club on Sunday, Jan 3 at 9:30 PM. Tickets via Ticketmaster, from $46\u2013$56."
+      "description": "Live show at Birdland Jazz Club on Sunday, Jan 3 at 11:30 PM. Tickets via Ticketmaster, from $46\u2013$56."
     },
     {
       "id": "e-5336499b79",
@@ -8666,6 +8143,10 @@
         {
           "name": "Ticketmaster",
           "url": "https://www.ticketweb.com/event/vanessa-perea-trio-mezzrow-tickets/14441944"
+        },
+        {
+          "name": "Ticketmaster",
+          "url": "https://www.ticketweb.com/event/vanessa-perea-trio-mezzrow-tickets/14441954"
         }
       ],
       "description": "Live show at Mezzrow on Sunday, Jan 3 at 10:00 PM. Tickets via Ticketmaster, from $44\u2013$44."
@@ -8692,6 +8173,371 @@
         }
       ],
       "description": "Live show at Berlin on Sunday, Jan 3 at 10:30 PM. Tickets via Ticketmaster, from $13\u2013$13."
+    },
+    {
+      "id": "e-afcf1f7be9",
+      "title": "Vince Giordano and the Nighthawks",
+      "category": "stagesound",
+      "subcategory": "concerts",
+      "tags": [
+        "g-jazz"
+      ],
+      "neighborhood": "midtownE",
+      "borough": "manhattan",
+      "venue": "Birdland Theater",
+      "start": "2027-01-04T22:30:00Z",
+      "end": "2027-01-05T01:30:00+00:00",
+      "price": "$$",
+      "tentpole": false,
+      "sources": [
+        {
+          "name": "Ticketmaster",
+          "url": "https://www.ticketweb.com/event/vince-giordano-and-the-nighthawks-birdland-theater-tickets/14309624"
+        }
+      ],
+      "description": "Live show at Birdland Theater on Monday, Jan 4 at 6:30 PM. Tickets via Ticketmaster, from $25\u2013$46."
+    },
+    {
+      "id": "e-657c6453c5",
+      "title": "Spike Wilner Trio",
+      "category": "stagesound",
+      "subcategory": "concerts",
+      "tags": [
+        "g-jazz"
+      ],
+      "neighborhood": "midtownE",
+      "borough": "manhattan",
+      "venue": "Mezzrow",
+      "start": "2027-01-04T23:00:00Z",
+      "end": "2027-01-05T02:00:00+00:00",
+      "price": "$$",
+      "tentpole": false,
+      "sources": [
+        {
+          "name": "Ticketmaster",
+          "url": "https://www.ticketweb.com/event/spike-wilner-trio-mezzrow-tickets/15081793"
+        }
+      ],
+      "description": "Live show at Mezzrow on Monday, Jan 4 at 7:00 PM. Tickets via Ticketmaster, from $44\u2013$44."
+    },
+    {
+      "id": "e-f8bbaf1e76",
+      "title": "Owen Howard Quintet",
+      "category": "stagesound",
+      "subcategory": "concerts",
+      "tags": [
+        "g-jazz"
+      ],
+      "neighborhood": "midtownE",
+      "borough": "manhattan",
+      "venue": "Smalls Jazz Club",
+      "start": "2027-01-04T23:00:00Z",
+      "end": "2027-01-05T02:00:00+00:00",
+      "price": "$$",
+      "tentpole": false,
+      "sources": [
+        {
+          "name": "Ticketmaster",
+          "url": "https://www.ticketweb.com/event/owen-howard-quintet-smalls-jazz-club-tickets/14416934"
+        }
+      ],
+      "description": "Live show at Smalls Jazz Club on Monday, Jan 4 at 7:00 PM. Tickets via Ticketmaster, from $44\u2013$44."
+    },
+    {
+      "id": "e-8219524791",
+      "title": "Nicole Zuraitis",
+      "category": "stagesound",
+      "subcategory": "concerts",
+      "tags": [
+        "g-jazz"
+      ],
+      "neighborhood": "midtownE",
+      "borough": "manhattan",
+      "venue": "Birdland Jazz Club",
+      "start": "2027-01-05T00:00:00Z",
+      "end": "2027-01-05T03:00:00+00:00",
+      "price": "$",
+      "tentpole": false,
+      "sources": [
+        {
+          "name": "Ticketmaster",
+          "url": "https://www.ticketweb.com/event/nicole-zuraitis-birdland-jazz-club-tickets/14402604"
+        }
+      ],
+      "description": "Live show at Birdland Jazz Club on Monday, Jan 4 at 8:00 PM. Tickets via Ticketmaster, from $0\u2013$0."
+    },
+    {
+      "id": "e-0fedddd11a",
+      "title": "Spike Wilner Trio",
+      "category": "stagesound",
+      "subcategory": "concerts",
+      "tags": [
+        "g-jazz"
+      ],
+      "neighborhood": "midtownE",
+      "borough": "manhattan",
+      "venue": "Mezzrow",
+      "start": "2027-01-05T00:30:00Z",
+      "end": "2027-01-05T03:30:00+00:00",
+      "price": "$$",
+      "tentpole": false,
+      "sources": [
+        {
+          "name": "Ticketmaster",
+          "url": "https://www.ticketweb.com/event/spike-wilner-trio-mezzrow-tickets/15081803"
+        }
+      ],
+      "description": "Live show at Mezzrow on Monday, Jan 4 at 8:30 PM. Tickets via Ticketmaster, from $44\u2013$44."
+    },
+    {
+      "id": "e-d43ece819d",
+      "title": "John Hart & Jake Hart Quintet feat. Chris Potter",
+      "category": "stagesound",
+      "subcategory": "concerts",
+      "tags": [
+        "g-jazz"
+      ],
+      "neighborhood": "midtownE",
+      "borough": "manhattan",
+      "venue": "Jazzcultural",
+      "start": "2027-01-05T00:30:00Z",
+      "end": "2027-01-05T03:30:00+00:00",
+      "price": "$$",
+      "tentpole": false,
+      "sources": [
+        {
+          "name": "Ticketmaster",
+          "url": "https://www.ticketweb.com/event/john-hart-jake-hart-jazzcultural-tickets/15062473"
+        },
+        {
+          "name": "Ticketmaster",
+          "url": "https://www.ticketweb.com/event/john-hart-jake-hart-jazzcultural-tickets/15063773"
+        }
+      ],
+      "description": "Live show at Jazzcultural on Monday, Jan 4 at 10:00 PM. Tickets via Ticketmaster, from $44\u2013$44."
+    },
+    {
+      "id": "e-9d25e57d07",
+      "title": "Owen Howard Quintet",
+      "category": "stagesound",
+      "subcategory": "concerts",
+      "tags": [
+        "g-jazz"
+      ],
+      "neighborhood": "midtownE",
+      "borough": "manhattan",
+      "venue": "Smalls Jazz Club",
+      "start": "2027-01-05T00:30:00Z",
+      "end": "2027-01-05T03:30:00+00:00",
+      "price": "$$",
+      "tentpole": false,
+      "sources": [
+        {
+          "name": "Ticketmaster",
+          "url": "https://www.ticketweb.com/event/owen-howard-quintet-smalls-jazz-club-tickets/14417654"
+        }
+      ],
+      "description": "Live show at Smalls Jazz Club on Monday, Jan 4 at 8:30 PM. Tickets via Ticketmaster, from $44\u2013$44."
+    },
+    {
+      "id": "e-367d086ea6",
+      "title": "Live Piano Karaoke With Leslie Goshko",
+      "category": "stagesound",
+      "subcategory": "concerts",
+      "tags": [
+        "music"
+      ],
+      "neighborhood": "midtownE",
+      "borough": "manhattan",
+      "venue": "Wild Horses",
+      "start": "2027-01-05T01:00:00Z",
+      "end": "2027-01-05T04:00:00+00:00",
+      "price": "$",
+      "tentpole": false,
+      "sources": [
+        {
+          "name": "Ticketmaster",
+          "url": "https://www.ticketweb.com/event/live-piano-karaoke-with-leslie-wild-horses-tickets/15075433"
+        }
+      ],
+      "description": "Live show at Wild Horses on Monday, Jan 4 at 9:00 PM. Tickets via Ticketmaster, from $0\u2013$0."
+    },
+    {
+      "id": "e-3377222221",
+      "title": "Dizzy Gillespie All-Stars",
+      "category": "stagesound",
+      "subcategory": "concerts",
+      "tags": [
+        "g-jazz"
+      ],
+      "neighborhood": "westvillage",
+      "borough": "manhattan",
+      "venue": "Blue Note Jazz Club",
+      "start": "2027-01-05T01:00:00Z",
+      "end": "2027-01-05T04:00:00+00:00",
+      "price": "$$",
+      "tentpole": false,
+      "sources": [
+        {
+          "name": "Ticketmaster",
+          "url": "https://www.ticketweb.com/event/dizzy-gillespie-all-stars-blue-note-jazz-club-tickets/14453244"
+        },
+        {
+          "name": "Ticketmaster",
+          "url": "https://www.ticketweb.com/event/dizzy-gillespie-all-stars-blue-note-jazz-club-tickets/14453254"
+        }
+      ],
+      "description": "Live show at Blue Note Jazz Club on Monday, Jan 4 at 11:30 PM. Tickets via Ticketmaster, from $38\u2013$55."
+    },
+    {
+      "id": "e-c57b5d3c41",
+      "title": "Vince Giordano and the Nighthawks",
+      "category": "stagesound",
+      "subcategory": "concerts",
+      "tags": [
+        "g-jazz"
+      ],
+      "neighborhood": "midtownE",
+      "borough": "manhattan",
+      "venue": "Birdland Theater",
+      "start": "2027-01-05T01:30:00Z",
+      "end": "2027-01-05T04:30:00+00:00",
+      "price": "$$",
+      "tentpole": false,
+      "sources": [
+        {
+          "name": "Ticketmaster",
+          "url": "https://www.ticketweb.com/event/vince-giordano-and-the-nighthawks-birdland-theater-tickets/14309634"
+        },
+        {
+          "name": "Ticketmaster",
+          "url": "https://www.ticketweb.com/event/vince-giordano-and-the-nighthawks-birdland-theater-tickets/14309684"
+        }
+      ],
+      "description": "Live show at Birdland Theater on Tuesday, Jan 5 at 6:30 PM. Tickets via Ticketmaster, from $25\u2013$46."
+    },
+    {
+      "id": "e-7b7826e3c5",
+      "title": "Sam Dillon/Andrew Gould Quintet",
+      "category": "stagesound",
+      "subcategory": "concerts",
+      "tags": [
+        "g-jazz"
+      ],
+      "neighborhood": "midtownE",
+      "borough": "manhattan",
+      "venue": "Smalls Jazz Club",
+      "start": "2027-01-05T02:00:00Z",
+      "end": "2027-01-05T05:00:00+00:00",
+      "price": "$$",
+      "tentpole": false,
+      "sources": [
+        {
+          "name": "Ticketmaster",
+          "url": "https://www.ticketweb.com/event/sam-dillonandrew-gould-quintet-smalls-jazz-club-tickets/14417854"
+        },
+        {
+          "name": "Ticketmaster",
+          "url": "https://www.ticketweb.com/event/sam-dillonandrew-gould-quintet-smalls-jazz-club-tickets/14418484"
+        }
+      ],
+      "description": "Live show at Smalls Jazz Club on Monday, Jan 4 at 10:00 PM. Tickets via Ticketmaster, from $44\u2013$44."
+    },
+    {
+      "id": "e-ca761b420d",
+      "title": "Ed Cherry Trio",
+      "category": "stagesound",
+      "subcategory": "concerts",
+      "tags": [
+        "g-jazz"
+      ],
+      "neighborhood": "midtownE",
+      "borough": "manhattan",
+      "venue": "Mezzrow",
+      "start": "2027-01-05T02:00:00Z",
+      "end": "2027-01-05T05:00:00+00:00",
+      "price": "$$",
+      "tentpole": false,
+      "sources": [
+        {
+          "name": "Ticketmaster",
+          "url": "https://www.ticketweb.com/event/ed-cherry-trio-mezzrow-tickets/14441994"
+        },
+        {
+          "name": "Ticketmaster",
+          "url": "https://www.ticketweb.com/event/ed-cherry-trio-mezzrow-tickets/14442014"
+        }
+      ],
+      "description": "Live show at Mezzrow on Monday, Jan 4 at 10:00 PM. Tickets via Ticketmaster, from $44\u2013$44."
+    },
+    {
+      "id": "e-aebb137d70",
+      "title": "Jim Caruso's Cast Party with Billy Stritch",
+      "category": "stagesound",
+      "subcategory": "concerts",
+      "tags": [
+        "music"
+      ],
+      "neighborhood": "midtownE",
+      "borough": "manhattan",
+      "venue": "Birdland Jazz Club",
+      "start": "2027-01-05T02:30:00Z",
+      "end": "2027-01-05T05:30:00+00:00",
+      "price": "$$",
+      "tentpole": false,
+      "sources": [
+        {
+          "name": "Ticketmaster",
+          "url": "https://www.ticketweb.com/event/jim-carusos-cast-party-with-birdland-jazz-club-tickets/14309594"
+        }
+      ],
+      "description": "Live show at Birdland Jazz Club on Monday, Jan 4 at 10:30 PM. Tickets via Ticketmaster, from $35\u2013$46."
+    },
+    {
+      "id": "e-c4d0084ee0",
+      "title": "Domo Branch Quintet",
+      "category": "stagesound",
+      "subcategory": "concerts",
+      "tags": [
+        "g-jazz"
+      ],
+      "neighborhood": "midtownE",
+      "borough": "manhattan",
+      "venue": "Smalls Jazz Club",
+      "start": "2027-01-05T23:00:00Z",
+      "end": "2027-01-06T02:00:00+00:00",
+      "price": "$$",
+      "tentpole": false,
+      "sources": [
+        {
+          "name": "Ticketmaster",
+          "url": "https://www.ticketweb.com/event/domo-branch-quintet-smalls-jazz-club-tickets/14417024"
+        }
+      ],
+      "description": "Live show at Smalls Jazz Club on Tuesday, Jan 5 at 7:00 PM. Tickets via Ticketmaster, from $44\u2013$44."
+    },
+    {
+      "id": "e-5cb0be15c0",
+      "title": "Tessa Souter Quartet",
+      "category": "stagesound",
+      "subcategory": "concerts",
+      "tags": [
+        "g-jazz"
+      ],
+      "neighborhood": "midtownE",
+      "borough": "manhattan",
+      "venue": "Mezzrow",
+      "start": "2027-01-05T23:00:00Z",
+      "end": "2027-01-06T02:00:00+00:00",
+      "price": "$$",
+      "tentpole": false,
+      "sources": [
+        {
+          "name": "Ticketmaster",
+          "url": "https://www.ticketweb.com/event/tessa-souter-quartet-mezzrow-tickets/14426884"
+        }
+      ],
+      "description": "Live show at Mezzrow on Tuesday, Jan 5 at 7:00 PM. Tickets via Ticketmaster, from $44\u2013$44."
     }
   ]
 }
